@@ -43,7 +43,7 @@ public class Board
 
         m_whitePlayer = new WhitePlayer(this, whiteStandardLegalMoves, blackStandardLegalMoves);
         m_blackPlayer = new BlackPlayer(this, blackStandardLegalMoves, whiteStandardLegalMoves);
-        Debug.LogWarning(i_builder.nextMoveMaker);
+
         m_currentPlayer = WhichColor.choosePlayer(m_whitePlayer, m_blackPlayer, i_builder.nextMoveMaker);
 
 

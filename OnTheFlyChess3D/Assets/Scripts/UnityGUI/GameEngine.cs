@@ -29,11 +29,8 @@ public class GameEngine : MonoBehaviour
     private void TEST_FOR_TRANS_POSITION()
     {
         // white first move
-        Move move1 = Move.MoveFactory.createMove(logicBoard, 52, 36);
-        MoveTransition transition = logicBoard.currentPlayer().makeMove(move1);
-        logicBoard = transition.getTransitionBoard();
-
-        transGamePiece(52, 36);
+     
+        transGamePiece(8, 16);
 
     }
 
@@ -54,20 +51,29 @@ public class GameEngine : MonoBehaviour
     // init the Dictionary<short, GameObject> PiecesList to get EASY access to UI piece and control them
     private void initPieceList()
     {
-        for(short i = 0, j = 48; i < 16; i++, j++)
+        GameObject a = Instantiate(ListObjBlackPieces[0]);
+        piecesListHash.Add(8, a);
+
+
+       /* for(short i = 0, j = 48; i < 16; i++, j++)
         {
             GameObject whiteObjPiece = Instantiate(ListObjWhitePieces[i]);
             GameObject blackObjPiece = Instantiate(ListObjBlackPieces[i]);
             piecesListHash.Add(i, whiteObjPiece);
             piecesListHash.Add(j, blackObjPiece);
-        }
+        }*/
     }
 
     private void transGamePiece(short i_source, short i_destintion) 
     {
-        GameObject movingPiece = piecesListHash[i_source];
-        movingPiece.transform.position = new Vector3(0.2413767f, -0.03164852f, 0.001971484f);
+        
+        int[] temp = getIndex(i_destintion);
+        piecesListHash[i_source].transform.position = new Vector3(temp[0], 0.5f, temp[1]);
         changeKeyValueOfPieceDictionary(i_source, i_destintion);
+    }
+    private int[] getIndex(int i_index)
+    {
+        return new int[] { i_index / 8, i_index % 8 };
     }
 
     // change the key (key is the current index where Piece in on the Tile) value of the Dictionary after making move
