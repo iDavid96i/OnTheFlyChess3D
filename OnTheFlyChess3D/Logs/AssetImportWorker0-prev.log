@@ -15,11 +15,11 @@ C:/Users/David/Desktop/OnTheFlyChess3D/OnTheFlyChess3D
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-52327
+57522
 Successfully changed project path to: C:/Users/David/Desktop/OnTheFlyChess3D/OnTheFlyChess3D
 C:/Users/David/Desktop/OnTheFlyChess3D/OnTheFlyChess3D
 Using Asset Import Pipeline V2.
-Refreshing native plugins compatible for Editor in 24.26 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 22.21 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2020.3.29f1 (2ff179115da0)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2020.3.29f1/Editor/Data/Resources/UnitySubsystems
@@ -35,80 +35,80 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2020.3.29f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2020.3.29f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2020.3.29f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56992
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56564
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2020.3.29f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2020.3.29f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.001556 seconds.
+Registered in 0.001686 seconds.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
-Refreshing native plugins compatible for Editor in 21.60 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 22.45 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  0.407 seconds
+- Completed reload, in  0.403 seconds
 Domain Reload Profiling:
-	ReloadAssembly (407ms)
+	ReloadAssembly (403ms)
 		BeginReloadAssembly (46ms)
 			ExecutionOrderSort (0ms)
 			DisableScriptedObjects (0ms)
 			BackupInstance (0ms)
 			ReleaseScriptingObjects (0ms)
 			CreateAndSetChildDomain (1ms)
-		EndReloadAssembly (310ms)
-			LoadAssemblies (45ms)
+		EndReloadAssembly (306ms)
+			LoadAssemblies (44ms)
 			RebuildTransferFunctionScriptingTraits (0ms)
 			SetupTypeCache (96ms)
 			ReleaseScriptCaches (0ms)
-			RebuildScriptCaches (25ms)
-			SetupLoadedEditorAssemblies (120ms)
+			RebuildScriptCaches (24ms)
+			SetupLoadedEditorAssemblies (118ms)
 				LogAssemblyErrors (0ms)
 				InitializePlatformSupportModulesInManaged (5ms)
 				SetLoadedEditorAssemblies (0ms)
-				RefreshPlugins (22ms)
+				RefreshPlugins (23ms)
 				BeforeProcessingInitializeOnLoad (12ms)
-				ProcessInitializeOnLoadAttributes (62ms)
-				ProcessInitializeOnLoadMethodAttributes (20ms)
+				ProcessInitializeOnLoadAttributes (60ms)
+				ProcessInitializeOnLoadMethodAttributes (18ms)
 				AfterProcessingInitializeOnLoad (0ms)
 				EditorAssembliesLoaded (0ms)
 			ExecutionOrderSort2 (0ms)
 			AwakeInstancesAfterBackupRestoration (0ms)
 Platform modules already initialized, skipping
 Registering precompiled user dll's ...
-Registered in 0.001926 seconds.
+Registered in 0.001889 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
-Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 0.24 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  0.729 seconds
+- Completed reload, in  0.697 seconds
 Domain Reload Profiling:
-	ReloadAssembly (730ms)
+	ReloadAssembly (698ms)
 		BeginReloadAssembly (103ms)
 			ExecutionOrderSort (0ms)
-			DisableScriptedObjects (4ms)
+			DisableScriptedObjects (3ms)
 			BackupInstance (0ms)
 			ReleaseScriptingObjects (0ms)
 			CreateAndSetChildDomain (15ms)
-		EndReloadAssembly (585ms)
+		EndReloadAssembly (553ms)
 			LoadAssemblies (65ms)
 			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (192ms)
+			SetupTypeCache (172ms)
 			ReleaseScriptCaches (0ms)
-			RebuildScriptCaches (31ms)
-			SetupLoadedEditorAssemblies (243ms)
+			RebuildScriptCaches (33ms)
+			SetupLoadedEditorAssemblies (230ms)
 				LogAssemblyErrors (0ms)
 				InitializePlatformSupportModulesInManaged (4ms)
 				SetLoadedEditorAssemblies (0ms)
 				RefreshPlugins (0ms)
-				BeforeProcessingInitializeOnLoad (61ms)
-				ProcessInitializeOnLoadAttributes (166ms)
+				BeforeProcessingInitializeOnLoad (57ms)
+				ProcessInitializeOnLoadAttributes (156ms)
 				ProcessInitializeOnLoadMethodAttributes (6ms)
 				AfterProcessingInitializeOnLoad (4ms)
 				EditorAssembliesLoaded (0ms)
 			ExecutionOrderSort2 (0ms)
-			AwakeInstancesAfterBackupRestoration (4ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
 Platform modules already initialized, skipping
 ========================================================================
 Worker process is ready to serve import requests
@@ -120,7 +120,7 @@ System memory in use before: 69.8 MB.
 System memory in use after: 69.9 MB.
 
 Unloading 16 unused Assets to reduce memory usage. Loaded Objects now: 1964.
-Total: 1.813300 ms (FindLiveObjects: 0.087000 ms CreateObjectMapping: 0.030400 ms MarkObjects: 1.628000 ms  DeleteObjects: 0.067400 ms)
+Total: 1.790200 ms (FindLiveObjects: 0.088800 ms CreateObjectMapping: 0.030600 ms MarkObjects: 1.619100 ms  DeleteObjects: 0.051000 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
@@ -134,611 +134,287 @@ AssetImportParameters requested are different than current active one (requested
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
 Received Import Request.
-  path: Assets/All_board.prefab
-  artifactKey: Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/All_board.prefab using Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b) WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
-WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-UnityEditor.EditorUtility:Internal_InstantiateRemoveAllNonAnimationComponentsSingle (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateRemoveAllNonAnimationComponents (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateForAnimatorPreview (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:UpdateGameObject (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:.ctor (UnityEngine.Object)
-UnityEditor.GameObjectInspector:GetPreviewData ()
-UnityEditor.GameObjectInspector:RenderStaticPreview (string,UnityEngine.Object[],int,int)
-UnityEditor.AssetPreviewUpdater:CreatePreviewForAsset (UnityEngine.Object,UnityEngine.Object[],string)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
- -> (artifact id: 'e6d0559a19778bcdd38d74392c10c734') in 0.113620 seconds 
-  Import took 0.116891 seconds .
+  path: ProjectSettings/TagManager.asset
+  artifactKey: Guid(00000000000000003000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing ProjectSettings/TagManager.asset using Guid(00000000000000003000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ce6a35c3cddc746e7501c0bd0ed6d4ce') in 0.024702 seconds 
+  Import took 0.026600 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 3.971416 seconds.
-  path: Assets/pCube5.prefab
-  artifactKey: Guid(56cd8938fe984364489a191540a44146) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/pCube5.prefab using Guid(56cd8938fe984364489a191540a44146) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0187225750a8e9a2e2279a9f3f7434b4') in 0.015720 seconds 
-  Import took 0.018593 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.103469 seconds.
-  path: Assets/All_board.prefab
-  artifactKey: Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/All_board.prefab using Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b) WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
-WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-UnityEditor.EditorUtility:Internal_InstantiateRemoveAllNonAnimationComponentsSingle (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateRemoveAllNonAnimationComponents (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateForAnimatorPreview (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:UpdateGameObject (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:.ctor (UnityEngine.Object)
-UnityEditor.GameObjectInspector:GetPreviewData ()
-UnityEditor.GameObjectInspector:RenderStaticPreview (string,UnityEngine.Object[],int,int)
-UnityEditor.AssetPreviewUpdater:CreatePreviewForAsset (UnityEngine.Object,UnityEngine.Object[],string)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
- -> (artifact id: '29a67f3c85994ebccca7ea691b854a07') in 0.035492 seconds 
-  Import took 0.039273 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 1.784652 seconds.
-  path: Assets/All_board.prefab
-  artifactKey: Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/All_board.prefab using Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b) WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
-WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-UnityEditor.EditorUtility:Internal_InstantiateRemoveAllNonAnimationComponentsSingle (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateRemoveAllNonAnimationComponents (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateForAnimatorPreview (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:UpdateGameObject (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:.ctor (UnityEngine.Object)
-UnityEditor.GameObjectInspector:GetPreviewData ()
-UnityEditor.GameObjectInspector:RenderStaticPreview (string,UnityEngine.Object[],int,int)
-UnityEditor.AssetPreviewUpdater:CreatePreviewForAsset (UnityEngine.Object,UnityEngine.Object[],string)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
- -> (artifact id: '27a9ab394428775e700ea83277580188') in 0.033780 seconds 
-  Import took 0.037156 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 42.171484 seconds.
-  path: Assets/board_Board.prefab
-  artifactKey: Guid(22f4407178427814ca7243a7665794af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/board_Board.prefab using Guid(22f4407178427814ca7243a7665794af) Importer(815301076,1909f56bfc062723c751e8b465ee728b) WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
-WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-UnityEditor.EditorUtility:Internal_InstantiateRemoveAllNonAnimationComponentsSingle (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateRemoveAllNonAnimationComponents (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateForAnimatorPreview (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:UpdateGameObject (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:.ctor (UnityEngine.Object)
-UnityEditor.GameObjectInspector:GetPreviewData ()
-UnityEditor.GameObjectInspector:RenderStaticPreview (string,UnityEngine.Object[],int,int)
-UnityEditor.AssetPreviewUpdater:CreatePreviewForAsset (UnityEngine.Object,UnityEngine.Object[],string)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
- -> (artifact id: '9e7bf73087b20b3437c1da1f2724a9e1') in 0.032933 seconds 
-  Import took 0.037531 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.126984 seconds.
-  path: Assets/All_board.prefab
-  artifactKey: Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/All_board.prefab using Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b) WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
-WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-UnityEditor.EditorUtility:Internal_InstantiateRemoveAllNonAnimationComponentsSingle (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateRemoveAllNonAnimationComponents (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateForAnimatorPreview (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:UpdateGameObject (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:.ctor (UnityEngine.Object)
-UnityEditor.GameObjectInspector:GetPreviewData ()
-UnityEditor.GameObjectInspector:RenderStaticPreview (string,UnityEngine.Object[],int,int)
-UnityEditor.AssetPreviewUpdater:CreatePreviewForAsset (UnityEngine.Object,UnityEngine.Object[],string)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
- -> (artifact id: '3d1d7cdc6deabb086a4398acef6b7709') in 0.032907 seconds 
-  Import took 0.036460 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 25.604284 seconds.
-  path: Assets/Group_A.prefab
-  artifactKey: Guid(b4140deb532d30d4aab21f393cb84f7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Group_A.prefab using Guid(b4140deb532d30d4aab21f393cb84f7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '55a703cd7d99c67c1363d98d33d2aee3') in 0.020637 seconds 
-  Import took 0.023929 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.145258 seconds.
-  path: Assets/All_board.prefab
-  artifactKey: Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/All_board.prefab using Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b) WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
-WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-UnityEditor.EditorUtility:Internal_InstantiateRemoveAllNonAnimationComponentsSingle (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateRemoveAllNonAnimationComponents (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateForAnimatorPreview (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:UpdateGameObject (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:.ctor (UnityEngine.Object)
-UnityEditor.GameObjectInspector:GetPreviewData ()
-UnityEditor.GameObjectInspector:RenderStaticPreview (string,UnityEngine.Object[],int,int)
-UnityEditor.AssetPreviewUpdater:CreatePreviewForAsset (UnityEngine.Object,UnityEngine.Object[],string)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
- -> (artifact id: '0a194a35c5d343bce0b8c9d54bee7876') in 0.034063 seconds 
-  Import took 0.037494 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 2.206200 seconds.
-  path: Assets/Group_B.prefab
-  artifactKey: Guid(40ae3f2d4d0da5842a49e7563814240b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Group_B.prefab using Guid(40ae3f2d4d0da5842a49e7563814240b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '01a37d2e6b28e40d6a75e2cec5e9d113') in 0.020023 seconds 
-  Import took 0.022890 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.175864 seconds.
-  path: Assets/All_board.prefab
-  artifactKey: Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/All_board.prefab using Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b) WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
-WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-UnityEditor.EditorUtility:Internal_InstantiateRemoveAllNonAnimationComponentsSingle (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateRemoveAllNonAnimationComponents (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateForAnimatorPreview (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:UpdateGameObject (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:.ctor (UnityEngine.Object)
-UnityEditor.GameObjectInspector:GetPreviewData ()
-UnityEditor.GameObjectInspector:RenderStaticPreview (string,UnityEngine.Object[],int,int)
-UnityEditor.AssetPreviewUpdater:CreatePreviewForAsset (UnityEngine.Object,UnityEngine.Object[],string)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
- -> (artifact id: '450082f7caea97d35e358c239a757af2') in 0.034261 seconds 
-  Import took 0.038084 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 39.380572 seconds.
-  path: Assets/Hourglass.prefab
-  artifactKey: Guid(3cde6df8a3e42014a982c6bca103e591) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Hourglass.prefab using Guid(3cde6df8a3e42014a982c6bca103e591) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7e6d07265a51976715324f865b580190') in 0.017965 seconds 
-  Import took 0.020742 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.182187 seconds.
-  path: Assets/All_board.prefab
-  artifactKey: Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/All_board.prefab using Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b) WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
-WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-UnityEditor.EditorUtility:Internal_InstantiateRemoveAllNonAnimationComponentsSingle (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateRemoveAllNonAnimationComponents (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateForAnimatorPreview (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:UpdateGameObject (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:.ctor (UnityEngine.Object)
-UnityEditor.GameObjectInspector:GetPreviewData ()
-UnityEditor.GameObjectInspector:RenderStaticPreview (string,UnityEngine.Object[],int,int)
-UnityEditor.AssetPreviewUpdater:CreatePreviewForAsset (UnityEngine.Object,UnityEngine.Object[],string)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
- -> (artifact id: '51947d6112c35fb2dbdfd249210d306c') in 0.032134 seconds 
-  Import took 0.035455 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 3.396674 seconds.
-  path: Assets/Table.prefab
-  artifactKey: Guid(bea52f5c610bba44ab3a789a9eb0def1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Table.prefab using Guid(bea52f5c610bba44ab3a789a9eb0def1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a731c0a0e828e9d6111633ae8350f225') in 0.013828 seconds 
-  Import took 0.016611 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000187 seconds.
-  path: Assets/All_board.prefab
-  artifactKey: Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/All_board.prefab using Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b) WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
-WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-UnityEditor.EditorUtility:Internal_InstantiateRemoveAllNonAnimationComponentsSingle (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateRemoveAllNonAnimationComponents (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateForAnimatorPreview (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:UpdateGameObject (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:.ctor (UnityEngine.Object)
-UnityEditor.GameObjectInspector:GetPreviewData ()
-UnityEditor.GameObjectInspector:RenderStaticPreview (string,UnityEngine.Object[],int,int)
-UnityEditor.AssetPreviewUpdater:CreatePreviewForAsset (UnityEngine.Object,UnityEngine.Object[],string)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
- -> (artifact id: '81fc7b8fdb127346dc91f5b700c8b6da') in 0.042507 seconds 
-  Import took 0.045989 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 1.793464 seconds.
-  path: Assets/Walls.prefab
-  artifactKey: Guid(5faf48fc18c0a6f46ae867d0384887a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Walls.prefab using Guid(5faf48fc18c0a6f46ae867d0384887a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fb2b09058808961af5bd2f5888a9dc8c') in 0.013879 seconds 
-  Import took 0.016756 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.175104 seconds.
-  path: Assets/All_board.prefab
-  artifactKey: Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/All_board.prefab using Guid(071996f7804f6bd4aaa2d9abe0fe2849) Importer(815301076,1909f56bfc062723c751e8b465ee728b) WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
-WHITE
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-Board:.ctor (Builder) (at Assets/Scripts/board/Board.cs:46)
-Builder:build () (at Assets/Scripts/board/Board.cs:159)
-Board:createStandardBoard () (at Assets/Scripts/board/Board.cs:146)
-GameEngine:.ctor () (at Assets/Scripts/UnityGUI/GameEngine.cs:14)
-UnityEditor.EditorUtility:Internal_InstantiateRemoveAllNonAnimationComponentsSingle (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateRemoveAllNonAnimationComponents (UnityEngine.Object,UnityEngine.Vector3,UnityEngine.Quaternion)
-UnityEditor.EditorUtility:InstantiateForAnimatorPreview (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:UpdateGameObject (UnityEngine.Object)
-UnityEditor.GameObjectInspector/PreviewData:.ctor (UnityEngine.Object)
-UnityEditor.GameObjectInspector:GetPreviewData ()
-UnityEditor.GameObjectInspector:RenderStaticPreview (string,UnityEngine.Object[],int,int)
-UnityEditor.AssetPreviewUpdater:CreatePreviewForAsset (UnityEngine.Object,UnityEngine.Object[],string)
-
-(Filename: Assets/Scripts/board/Board.cs Line: 46)
-
- -> (artifact id: 'ccb9c7fea52710256b5815cef0171f0a') in 0.031253 seconds 
-  Import took 0.034629 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 65.588066 seconds.
-  path: Assets/GameUI/Materials/bord88.mat
-  artifactKey: Guid(53d567025bcb1524ba361a0a75a14fab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GameUI/Materials/bord88.mat using Guid(53d567025bcb1524ba361a0a75a14fab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dc568b03377c6056b3dfc1e8a2f49a24') in 0.064340 seconds 
-  Import took 0.067353 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 238.981603 seconds.
-  path: Assets/GameUI/All_board.fbm/Materials
-  artifactKey: Guid(cc44d1b075b3f5a44b8d1323b999ac4b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GameUI/All_board.fbm/Materials using Guid(cc44d1b075b3f5a44b8d1323b999ac4b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '31f76652ed59ec182dde2bac38fa9f70') in 0.003021 seconds 
-  Import took 0.005849 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.045892 seconds.
-  path: Assets/GameUI/All_board.fbm/Materials/bord.mat
-  artifactKey: Guid(333ed98c3c15145458013d8f5378c02f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GameUI/All_board.fbm/Materials/bord.mat using Guid(333ed98c3c15145458013d8f5378c02f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6c408b7e86e8facd26a0caf79b765807') in 0.010915 seconds 
-  Import took 0.017525 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000222 seconds.
-  path: Assets/GameUI/All_board.fbm/Materials/pattern-gb132dff97_1920.mat
-  artifactKey: Guid(7278649a7f5d37343a7a39425cac5ae8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GameUI/All_board.fbm/Materials/pattern-gb132dff97_1920.mat using Guid(7278649a7f5d37343a7a39425cac5ae8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '679f4d937cabfbc624aa4a4bf4a354db') in 0.012712 seconds 
-  Import took 0.016582 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000177 seconds.
-  path: Assets/GameUI/All_board.fbm/Materials/low_DefaultMaterial_BaseColor.mat
-  artifactKey: Guid(bf32d0353a4b79b409270b389f5d6a2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GameUI/All_board.fbm/Materials/low_DefaultMaterial_BaseColor.mat using Guid(bf32d0353a4b79b409270b389f5d6a2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '48f9487fe68fe82f6c0f3e96e722ec56') in 0.016193 seconds 
-  Import took 0.018737 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000191 seconds.
-  path: Assets/GameUI/All_board.fbm/Materials/texture-gfd19c6ac9_1920.mat
-  artifactKey: Guid(5015148b379d8194aa12af3bf6ec4409) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/GameUI/All_board.fbm/Materials/texture-gfd19c6ac9_1920.mat using Guid(5015148b379d8194aa12af3bf6ec4409) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9a0035bfaf6a939379239c6ee440f083') in 0.016039 seconds 
-  Import took 0.018572 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 522.547616 seconds.
-  path: Assets/prefabPieces/WhitePiece/Bishop1 .prefab
-  artifactKey: Guid(01f73062349662d40865eede61a1d746) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/Bishop1 .prefab using Guid(01f73062349662d40865eede61a1d746) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8f1e5626fad02dd6d5745931b39138e6') in 0.024938 seconds 
-  Import took 0.027797 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 13.563406 seconds.
-  path: Assets/prefabPieces/Bishop1 .prefab
-  artifactKey: Guid(bc1933b422f8ec44384df8172ce0d070) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/Bishop1 .prefab using Guid(bc1933b422f8ec44384df8172ce0d070) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '091e6d456a2ffb9947f2f0a8edae1c1b') in 0.011907 seconds 
-  Import took 0.014367 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 7.587463 seconds.
-  path: Assets/prefabPieces/WhitePiece/Bishop1 .prefab
-  artifactKey: Guid(01f73062349662d40865eede61a1d746) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/Bishop1 .prefab using Guid(01f73062349662d40865eede61a1d746) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '048b251b7961ceb8a8cd15d4f16f4be5') in 0.009937 seconds 
-  Import took 0.017192 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 21.192184 seconds.
-  path: Assets/prefabPieces/Bishop2 (1).prefab
-  artifactKey: Guid(07fbf39edd927f34085e51763d12a557) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/Bishop2 (1).prefab using Guid(07fbf39edd927f34085e51763d12a557) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cecdda8b2021e4e0ed677a370cd6a91e') in 0.017186 seconds 
-  Import took 0.020107 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 7.471193 seconds.
-  path: Assets/prefabPieces/Bishop2.prefab
-  artifactKey: Guid(07fbf39edd927f34085e51763d12a557) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/Bishop2.prefab using Guid(07fbf39edd927f34085e51763d12a557) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '65eab262daab21eb89dba8d4c79f4645') in 0.018139 seconds 
-  Import took 0.020675 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 6.280416 seconds.
-  path: Assets/prefabPieces/WhitePiece/Bishop2 (1).prefab
-  artifactKey: Guid(9fc4f3597db076247b58236b9be29f0b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/Bishop2 (1).prefab using Guid(9fc4f3597db076247b58236b9be29f0b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6950e2196510b5d00f12d1170cb234b5') in 0.009038 seconds 
-  Import took 0.011380 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 21.236708 seconds.
-  path: Assets/prefabPieces/WhitePiece/Bishop1 .prefab
-  artifactKey: Guid(01f73062349662d40865eede61a1d746) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/Bishop1 .prefab using Guid(01f73062349662d40865eede61a1d746) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c3122b5c79b498ea15bc858d52ecf7bd') in 0.004622 seconds 
-  Import took 0.011334 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000302 seconds.
-  path: Assets/prefabPieces/WhitePiece/Bishop2 (1).prefab
-  artifactKey: Guid(9fc4f3597db076247b58236b9be29f0b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/Bishop2 (1).prefab using Guid(9fc4f3597db076247b58236b9be29f0b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4307b507f1d3e3cabaa1d248e5e6be6e') in 0.004767 seconds 
-  Import took 0.007207 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 49.173269 seconds.
-  path: Assets/prefabPieces/BlackPiece/Bishop1 1.prefab
-  artifactKey: Guid(5b7a5d46bba982449af8df764b8f52e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/BlackPiece/Bishop1 1.prefab using Guid(5b7a5d46bba982449af8df764b8f52e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5423e6f739a0c8731074d7a36b276a42') in 0.020230 seconds 
-  Import took 0.023150 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 5.728461 seconds.
-  path: Assets/prefabPieces/BlackPiece/Bishop2 (1) 1.prefab
-  artifactKey: Guid(83e5f1124a4581149b55d3e4541c8fe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/BlackPiece/Bishop2 (1) 1.prefab using Guid(83e5f1124a4581149b55d3e4541c8fe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '294baeb06f118e2c96eecc793de6a469') in 0.017320 seconds 
-  Import took 0.019512 seconds .
+  Time since last request: 327.096760 seconds.
+  path: Assets/Scripts/UnityGUI/GameEngine.cs
+  artifactKey: Guid(1521b492e34a47843901e4932e068770) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/UnityGUI/GameEngine.cs using Guid(1521b492e34a47843901e4932e068770) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5e26f91d3eff64f6eab125512c672388') in 0.008700 seconds 
+  Import took 0.012322 seconds .
 
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.002537 seconds.
+Registered in 0.001937 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
-Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 0.32 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  0.650 seconds
+- Completed reload, in  0.648 seconds
 Domain Reload Profiling:
-	ReloadAssembly (650ms)
+	ReloadAssembly (648ms)
 		BeginReloadAssembly (87ms)
 			ExecutionOrderSort (0ms)
 			DisableScriptedObjects (3ms)
 			BackupInstance (0ms)
 			ReleaseScriptingObjects (0ms)
 			CreateAndSetChildDomain (25ms)
-		EndReloadAssembly (521ms)
-			LoadAssemblies (65ms)
+		EndReloadAssembly (517ms)
+			LoadAssemblies (71ms)
 			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (163ms)
+			SetupTypeCache (169ms)
 			ReleaseScriptCaches (1ms)
-			RebuildScriptCaches (30ms)
-			SetupLoadedEditorAssemblies (211ms)
+			RebuildScriptCaches (28ms)
+			SetupLoadedEditorAssemblies (200ms)
 				LogAssemblyErrors (0ms)
 				InitializePlatformSupportModulesInManaged (4ms)
 				SetLoadedEditorAssemblies (0ms)
 				RefreshPlugins (0ms)
 				BeforeProcessingInitializeOnLoad (52ms)
-				ProcessInitializeOnLoadAttributes (145ms)
+				ProcessInitializeOnLoadAttributes (133ms)
+				ProcessInitializeOnLoadMethodAttributes (6ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.27 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.7 MB.
+System memory in use after: 69.8 MB.
+
+Unloading 12 unused Assets to reduce memory usage. Loaded Objects now: 1966.
+Total: 1.817000 ms (FindLiveObjects: 0.087600 ms CreateObjectMapping: 0.032800 ms MarkObjects: 1.681100 ms  DeleteObjects: 0.014600 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 54.355984 seconds.
+  path: Assets/Scripts/UnityGUI/GameEngine.cs
+  artifactKey: Guid(1521b492e34a47843901e4932e068770) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/UnityGUI/GameEngine.cs using Guid(1521b492e34a47843901e4932e068770) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5e1df069c316b23689b3756f43ef3ce1') in 0.003585 seconds 
+  Import took 0.005440 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002195 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.633 seconds
+Domain Reload Profiling:
+	ReloadAssembly (633ms)
+		BeginReloadAssembly (81ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (22ms)
+		EndReloadAssembly (512ms)
+			LoadAssemblies (61ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (162ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (35ms)
+			SetupLoadedEditorAssemblies (196ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (52ms)
+				ProcessInitializeOnLoadAttributes (130ms)
+				ProcessInitializeOnLoadMethodAttributes (6ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (4ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.7 MB.
+System memory in use after: 69.8 MB.
+
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 1968.
+Total: 1.744400 ms (FindLiveObjects: 0.084600 ms CreateObjectMapping: 0.032900 ms MarkObjects: 1.613100 ms  DeleteObjects: 0.013300 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.003197 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.31 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.627 seconds
+Domain Reload Profiling:
+	ReloadAssembly (627ms)
+		BeginReloadAssembly (78ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (21ms)
+		EndReloadAssembly (509ms)
+			LoadAssemblies (60ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (162ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (37ms)
+			SetupLoadedEditorAssemblies (192ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (52ms)
+				ProcessInitializeOnLoadAttributes (126ms)
+				ProcessInitializeOnLoadMethodAttributes (5ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (4ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.7 MB.
+System memory in use after: 69.8 MB.
+
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 1970.
+Total: 1.721200 ms (FindLiveObjects: 0.084400 ms CreateObjectMapping: 0.027300 ms MarkObjects: 1.595600 ms  DeleteObjects: 0.013100 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001620 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.27 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.628 seconds
+Domain Reload Profiling:
+	ReloadAssembly (628ms)
+		BeginReloadAssembly (83ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (25ms)
+		EndReloadAssembly (501ms)
+			LoadAssemblies (63ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (163ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (28ms)
+			SetupLoadedEditorAssemblies (193ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (51ms)
+				ProcessInitializeOnLoadAttributes (128ms)
+				ProcessInitializeOnLoadMethodAttributes (6ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.26 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.7 MB.
+System memory in use after: 69.8 MB.
+
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 1972.
+Total: 1.811600 ms (FindLiveObjects: 0.108500 ms CreateObjectMapping: 0.048700 ms MarkObjects: 1.628100 ms  DeleteObjects: 0.025600 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001800 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.30 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.609 seconds
+Domain Reload Profiling:
+	ReloadAssembly (609ms)
+		BeginReloadAssembly (83ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (24ms)
+		EndReloadAssembly (486ms)
+			LoadAssemblies (62ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (155ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (29ms)
+			SetupLoadedEditorAssemblies (189ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (50ms)
+				ProcessInitializeOnLoadAttributes (124ms)
 				ProcessInitializeOnLoadMethodAttributes (6ms)
 				AfterProcessingInitializeOnLoad (4ms)
 				EditorAssembliesLoaded (0ms)
@@ -748,11 +424,581 @@ Platform modules already initialized, skipping
 Refreshing native plugins compatible for Editor in 0.26 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 73.3 MB.
-System memory in use after: 73.4 MB.
+System memory in use before: 69.7 MB.
+System memory in use after: 69.8 MB.
 
-Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 2006.
-Total: 2.000700 ms (FindLiveObjects: 0.092900 ms CreateObjectMapping: 0.031000 ms MarkObjects: 1.847700 ms  DeleteObjects: 0.028200 ms)
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 1974.
+Total: 1.820000 ms (FindLiveObjects: 0.085500 ms CreateObjectMapping: 0.032700 ms MarkObjects: 1.686400 ms  DeleteObjects: 0.014700 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001668 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.61 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.633 seconds
+Domain Reload Profiling:
+	ReloadAssembly (633ms)
+		BeginReloadAssembly (78ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (20ms)
+		EndReloadAssembly (508ms)
+			LoadAssemblies (65ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (169ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (27ms)
+			SetupLoadedEditorAssemblies (195ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (51ms)
+				ProcessInitializeOnLoadAttributes (129ms)
+				ProcessInitializeOnLoadMethodAttributes (6ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.27 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.7 MB.
+System memory in use after: 69.8 MB.
+
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 1976.
+Total: 1.800900 ms (FindLiveObjects: 0.097200 ms CreateObjectMapping: 0.028100 ms MarkObjects: 1.660500 ms  DeleteObjects: 0.014300 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001661 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.633 seconds
+Domain Reload Profiling:
+	ReloadAssembly (634ms)
+		BeginReloadAssembly (98ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (4ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (35ms)
+		EndReloadAssembly (496ms)
+			LoadAssemblies (61ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (152ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (28ms)
+			SetupLoadedEditorAssemblies (202ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (54ms)
+				ProcessInitializeOnLoadAttributes (133ms)
+				ProcessInitializeOnLoadMethodAttributes (6ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.7 MB.
+System memory in use after: 69.8 MB.
+
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 1978.
+Total: 1.850900 ms (FindLiveObjects: 0.087700 ms CreateObjectMapping: 0.029400 ms MarkObjects: 1.720000 ms  DeleteObjects: 0.013200 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001949 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.31 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.691 seconds
+Domain Reload Profiling:
+	ReloadAssembly (691ms)
+		BeginReloadAssembly (78ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (21ms)
+		EndReloadAssembly (567ms)
+			LoadAssemblies (66ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (198ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (31ms)
+			SetupLoadedEditorAssemblies (210ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (54ms)
+				ProcessInitializeOnLoadAttributes (142ms)
+				ProcessInitializeOnLoadMethodAttributes (5ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (4ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.26 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.7 MB.
+System memory in use after: 69.9 MB.
+
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 1980.
+Total: 2.159800 ms (FindLiveObjects: 0.101700 ms CreateObjectMapping: 0.039000 ms MarkObjects: 1.987700 ms  DeleteObjects: 0.029700 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001735 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.667 seconds
+Domain Reload Profiling:
+	ReloadAssembly (668ms)
+		BeginReloadAssembly (80ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (4ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (21ms)
+		EndReloadAssembly (544ms)
+			LoadAssemblies (66ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (207ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (30ms)
+			SetupLoadedEditorAssemblies (189ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (49ms)
+				ProcessInitializeOnLoadAttributes (125ms)
+				ProcessInitializeOnLoadMethodAttributes (5ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (4ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.7 MB.
+System memory in use after: 69.9 MB.
+
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 1982.
+Total: 1.788900 ms (FindLiveObjects: 0.088800 ms CreateObjectMapping: 0.026000 ms MarkObjects: 1.658900 ms  DeleteObjects: 0.014400 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001869 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.32 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.723 seconds
+Domain Reload Profiling:
+	ReloadAssembly (724ms)
+		BeginReloadAssembly (91ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (4ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (24ms)
+		EndReloadAssembly (589ms)
+			LoadAssemblies (70ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (180ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (35ms)
+			SetupLoadedEditorAssemblies (239ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (88ms)
+				ProcessInitializeOnLoadAttributes (135ms)
+				ProcessInitializeOnLoadMethodAttributes (6ms)
+				AfterProcessingInitializeOnLoad (5ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.8 MB.
+System memory in use after: 69.9 MB.
+
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 1984.
+Total: 1.759100 ms (FindLiveObjects: 0.091700 ms CreateObjectMapping: 0.031900 ms MarkObjects: 1.618100 ms  DeleteObjects: 0.016600 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001758 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.30 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.584 seconds
+Domain Reload Profiling:
+	ReloadAssembly (584ms)
+		BeginReloadAssembly (76ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (20ms)
+		EndReloadAssembly (470ms)
+			LoadAssemblies (59ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (150ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (26ms)
+			SetupLoadedEditorAssemblies (187ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (49ms)
+				ProcessInitializeOnLoadAttributes (125ms)
+				ProcessInitializeOnLoadMethodAttributes (5ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (4ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.26 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.8 MB.
+System memory in use after: 69.9 MB.
+
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 1986.
+Total: 1.985300 ms (FindLiveObjects: 0.090900 ms CreateObjectMapping: 0.030300 ms MarkObjects: 1.848900 ms  DeleteObjects: 0.014600 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001886 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.632 seconds
+Domain Reload Profiling:
+	ReloadAssembly (632ms)
+		BeginReloadAssembly (80ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (4ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (20ms)
+		EndReloadAssembly (509ms)
+			LoadAssemblies (65ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (173ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (27ms)
+			SetupLoadedEditorAssemblies (191ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (50ms)
+				ProcessInitializeOnLoadAttributes (126ms)
+				ProcessInitializeOnLoadMethodAttributes (6ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.38 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.8 MB.
+System memory in use after: 69.9 MB.
+
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 1988.
+Total: 2.808800 ms (FindLiveObjects: 0.330400 ms CreateObjectMapping: 0.081300 ms MarkObjects: 2.360700 ms  DeleteObjects: 0.034100 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.321528 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.29 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  4.605 seconds
+Domain Reload Profiling:
+	ReloadAssembly (4605ms)
+		BeginReloadAssembly (1912ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (22ms)
+		EndReloadAssembly (2655ms)
+			LoadAssemblies (3002ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (675ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (29ms)
+			SetupLoadedEditorAssemblies (723ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (54ms)
+				ProcessInitializeOnLoadAttributes (220ms)
+				ProcessInitializeOnLoadMethodAttributes (440ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (4ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.8 MB.
+System memory in use after: 69.9 MB.
+
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 1990.
+Total: 1.922200 ms (FindLiveObjects: 0.087700 ms CreateObjectMapping: 0.028400 ms MarkObjects: 1.775800 ms  DeleteObjects: 0.029600 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002012 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.27 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.710 seconds
+Domain Reload Profiling:
+	ReloadAssembly (711ms)
+		BeginReloadAssembly (94ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (4ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (29ms)
+		EndReloadAssembly (557ms)
+			LoadAssemblies (71ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (183ms)
+			ReleaseScriptCaches (2ms)
+			RebuildScriptCaches (39ms)
+			SetupLoadedEditorAssemblies (197ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (53ms)
+				ProcessInitializeOnLoadAttributes (130ms)
+				ProcessInitializeOnLoadMethodAttributes (6ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (4ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.26 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.8 MB.
+System memory in use after: 69.9 MB.
+
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 1992.
+Total: 1.784100 ms (FindLiveObjects: 0.086700 ms CreateObjectMapping: 0.028000 ms MarkObjects: 1.654300 ms  DeleteObjects: 0.014300 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001891 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.624 seconds
+Domain Reload Profiling:
+	ReloadAssembly (624ms)
+		BeginReloadAssembly (76ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (19ms)
+		EndReloadAssembly (509ms)
+			LoadAssemblies (60ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (157ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (30ms)
+			SetupLoadedEditorAssemblies (210ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (51ms)
+				ProcessInitializeOnLoadAttributes (142ms)
+				ProcessInitializeOnLoadMethodAttributes (6ms)
+				AfterProcessingInitializeOnLoad (5ms)
+				EditorAssembliesLoaded (1ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.39 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.8 MB.
+System memory in use after: 69.9 MB.
+
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 1994.
+Total: 5.256000 ms (FindLiveObjects: 0.532600 ms CreateObjectMapping: 0.137700 ms MarkObjects: 4.518100 ms  DeleteObjects: 0.061000 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
@@ -766,194 +1012,295 @@ AssetImportParameters requested are different than current active one (requested
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 65.865030 seconds.
-  path: Assets/prefabPieces/WhitePiece/Bishop1 .prefab
-  artifactKey: Guid(5b7a5d46bba982449af8df764b8f52e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/Bishop1 .prefab using Guid(5b7a5d46bba982449af8df764b8f52e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a1ead9a4014b0fa5abcbbec458d01747') in 0.045937 seconds 
-  Import took 0.052321 seconds .
+  Time since last request: 928.737829 seconds.
+  path: Assets/Scripts/UnityGUI/Pawn1White.prefab
+  artifactKey: Guid(fe5f56e9d9178214e9fec150d0039959) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/UnityGUI/Pawn1White.prefab using Guid(fe5f56e9d9178214e9fec150d0039959) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '006fa6294b71ad286891842056773910') in 0.099380 seconds 
+  Import took 0.101729 seconds .
 
 ========================================================================
-Received Import Request.
-  Time since last request: 10.371094 seconds.
-  path: Assets/prefabPieces/WhitePiece/Bishop2 .prefab
-  artifactKey: Guid(83e5f1124a4581149b55d3e4541c8fe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/Bishop2 .prefab using Guid(83e5f1124a4581149b55d3e4541c8fe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'da5ed50a1812ac79723da41c808ca5be') in 0.012427 seconds 
-  Import took 0.014594 seconds .
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001659 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.26 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.620 seconds
+Domain Reload Profiling:
+	ReloadAssembly (621ms)
+		BeginReloadAssembly (84ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (26ms)
+		EndReloadAssembly (495ms)
+			LoadAssemblies (66ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (166ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (26ms)
+			SetupLoadedEditorAssemblies (186ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (51ms)
+				ProcessInitializeOnLoadAttributes (121ms)
+				ProcessInitializeOnLoadMethodAttributes (6ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (4ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.24 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 72.9 MB.
+System memory in use after: 73.0 MB.
 
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 2003.
+Total: 1.799500 ms (FindLiveObjects: 0.087000 ms CreateObjectMapping: 0.028800 ms MarkObjects: 1.669200 ms  DeleteObjects: 0.013400 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
-Received Import Request.
-  Time since last request: 6.601155 seconds.
-  path: Assets/prefabPieces/WhitePiece/King .prefab
-  artifactKey: Guid(6f3b41c7c255d2f44bd3096a29d1ba5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/King .prefab using Guid(6f3b41c7c255d2f44bd3096a29d1ba5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8714dc571dec98182f421ba7b7228932') in 0.015585 seconds 
-  Import took 0.018046 seconds .
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002501 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.24 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.670 seconds
+Domain Reload Profiling:
+	ReloadAssembly (672ms)
+		BeginReloadAssembly (88ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (5ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (23ms)
+		EndReloadAssembly (543ms)
+			LoadAssemblies (75ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (178ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (28ms)
+			SetupLoadedEditorAssemblies (211ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (53ms)
+				ProcessInitializeOnLoadAttributes (143ms)
+				ProcessInitializeOnLoadMethodAttributes (6ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (4ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 72.9 MB.
+System memory in use after: 73.0 MB.
 
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 2005.
+Total: 1.838200 ms (FindLiveObjects: 0.093000 ms CreateObjectMapping: 0.029900 ms MarkObjects: 1.699400 ms  DeleteObjects: 0.015300 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
-Received Import Request.
-  Time since last request: 3.362802 seconds.
-  path: Assets/prefabPieces/WhitePiece/Knight1 .prefab
-  artifactKey: Guid(e85741122306fcb4cb24a7628e3f76f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/Knight1 .prefab using Guid(e85741122306fcb4cb24a7628e3f76f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6111b1d34fcd81daf5d380afec6d3595') in 0.014502 seconds 
-  Import took 0.016861 seconds .
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002051 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.666 seconds
+Domain Reload Profiling:
+	ReloadAssembly (666ms)
+		BeginReloadAssembly (82ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (22ms)
+		EndReloadAssembly (541ms)
+			LoadAssemblies (70ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (174ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (39ms)
+			SetupLoadedEditorAssemblies (198ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (52ms)
+				ProcessInitializeOnLoadAttributes (129ms)
+				ProcessInitializeOnLoadMethodAttributes (8ms)
+				AfterProcessingInitializeOnLoad (5ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (4ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.32 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 72.9 MB.
+System memory in use after: 73.0 MB.
 
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 2007.
+Total: 1.851000 ms (FindLiveObjects: 0.094300 ms CreateObjectMapping: 0.027300 ms MarkObjects: 1.702300 ms  DeleteObjects: 0.026700 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
-Received Import Request.
-  Time since last request: 3.769671 seconds.
-  path: Assets/prefabPieces/WhitePiece/Knight2.prefab
-  artifactKey: Guid(7a9a61c5f5b2b1d429d141a5d47db623) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/Knight2.prefab using Guid(7a9a61c5f5b2b1d429d141a5d47db623) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '907e01f8565e976385e2deb126084621') in 0.018808 seconds 
-  Import took 0.021521 seconds .
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001692 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.27 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.721 seconds
+Domain Reload Profiling:
+	ReloadAssembly (721ms)
+		BeginReloadAssembly (81ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (4ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (22ms)
+		EndReloadAssembly (600ms)
+			LoadAssemblies (64ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (197ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (49ms)
+			SetupLoadedEditorAssemblies (202ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (50ms)
+				ProcessInitializeOnLoadAttributes (131ms)
+				ProcessInitializeOnLoadMethodAttributes (9ms)
+				AfterProcessingInitializeOnLoad (7ms)
+				EditorAssembliesLoaded (1ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.43 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 72.9 MB.
+System memory in use after: 73.0 MB.
 
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 2009.
+Total: 2.298600 ms (FindLiveObjects: 0.152700 ms CreateObjectMapping: 0.050800 ms MarkObjects: 2.056500 ms  DeleteObjects: 0.037900 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
-Received Import Request.
-  Time since last request: 3.464777 seconds.
-  path: Assets/prefabPieces/WhitePiece/Queen .prefab
-  artifactKey: Guid(bf240b6c65e13794e96cb7ae171df6b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/Queen .prefab using Guid(bf240b6c65e13794e96cb7ae171df6b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b3ef02ecc3e3f8860cd79619d8866f74') in 0.018785 seconds 
-  Import took 0.021160 seconds .
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001840 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.28 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.637 seconds
+Domain Reload Profiling:
+	ReloadAssembly (637ms)
+		BeginReloadAssembly (76ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (20ms)
+		EndReloadAssembly (523ms)
+			LoadAssemblies (59ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (150ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (30ms)
+			SetupLoadedEditorAssemblies (218ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (5ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (70ms)
+				ProcessInitializeOnLoadAttributes (133ms)
+				ProcessInitializeOnLoadMethodAttributes (6ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (4ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.28 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1522 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 72.9 MB.
+System memory in use after: 73.0 MB.
 
-========================================================================
-Received Import Request.
-  Time since last request: 3.943557 seconds.
-  path: Assets/prefabPieces/WhitePiece/Rook1 .prefab
-  artifactKey: Guid(3ce861a1d97f6e14eab46c9b860961b3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/Rook1 .prefab using Guid(3ce861a1d97f6e14eab46c9b860961b3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '522c1b4dca65f384fbcfcf986d2d1cd0') in 0.013728 seconds 
-  Import took 0.016347 seconds .
+Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 2011.
+Total: 1.899100 ms (FindLiveObjects: 0.100000 ms CreateObjectMapping: 0.030300 ms MarkObjects: 1.752000 ms  DeleteObjects: 0.015400 ms)
 
-========================================================================
-Received Import Request.
-  Time since last request: 3.128573 seconds.
-  path: Assets/prefabPieces/WhitePiece/Rook2 .prefab
-  artifactKey: Guid(c704fc8ec44ce534daf154a628e05ee6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/Rook2 .prefab using Guid(c704fc8ec44ce534daf154a628e05ee6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a4e13ab02470e1f5745a9e68cf5f023a') in 0.013450 seconds 
-  Import took 0.016142 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 3.440900 seconds.
-  path: Assets/prefabPieces/WhitePiece/soldier_1 .prefab
-  artifactKey: Guid(5ef83925f4afca941bf19edd7d26ee3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/soldier_1 .prefab using Guid(5ef83925f4afca941bf19edd7d26ee3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b1372b818003ca97cedaff552bf330ca') in 0.012507 seconds 
-  Import took 0.014956 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 4.834508 seconds.
-  path: Assets/prefabPieces/WhitePiece/soldier_2 .prefab
-  artifactKey: Guid(a55d3c6f8e6f5f94ab18de3666b3a3bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/soldier_2 .prefab using Guid(a55d3c6f8e6f5f94ab18de3666b3a3bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd776c9ef16fbc9df6d3544b1d187fd4e') in 0.021908 seconds 
-  Import took 0.024330 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 3.060882 seconds.
-  path: Assets/prefabPieces/WhitePiece/soldier_3 .prefab
-  artifactKey: Guid(e60a6d0d373aff2428e68d161014da95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/soldier_3 .prefab using Guid(e60a6d0d373aff2428e68d161014da95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '69cfe631ea4719a54ca91a6a1bb2de79') in 0.020488 seconds 
-  Import took 0.023049 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 4.806235 seconds.
-  path: Assets/prefabPieces/WhitePiece/soldier_4 .prefab
-  artifactKey: Guid(e6755cd5c8f84b040801c650da2da0dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/soldier_4 .prefab using Guid(e6755cd5c8f84b040801c650da2da0dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5c057e91e9e9380d4aea7833f285fbcd') in 0.021191 seconds 
-  Import took 0.023636 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 2.979719 seconds.
-  path: Assets/prefabPieces/WhitePiece/soldier_5 .prefab
-  artifactKey: Guid(886a3b95ce7590f4b8661c9416b6af7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/soldier_5 .prefab using Guid(886a3b95ce7590f4b8661c9416b6af7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd466ce3fab5f004a1e01c5ad432b156c') in 0.012268 seconds 
-  Import took 0.014570 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 3.587280 seconds.
-  path: Assets/prefabPieces/WhitePiece/soldier_6 .prefab
-  artifactKey: Guid(ecd94ba9c62ddb5488fe2b1d23f4dc71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/soldier_6 .prefab using Guid(ecd94ba9c62ddb5488fe2b1d23f4dc71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4f63a0d70898814f36cc405b2baf2919') in 0.022546 seconds 
-  Import took 0.025211 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 4.334315 seconds.
-  path: Assets/prefabPieces/WhitePiece/soldier_7 .prefab
-  artifactKey: Guid(3d48b393da438ff4698bcfb98235b8f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/soldier_7 .prefab using Guid(3d48b393da438ff4698bcfb98235b8f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5fccc48f37a295da175130e43d25e097') in 0.012685 seconds 
-  Import took 0.015303 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 3.205144 seconds.
-  path: Assets/prefabPieces/WhitePiece/soldier_8 .prefab
-  artifactKey: Guid(53de5f0e74f5736458ec06358929d0ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/WhitePiece/soldier_8 .prefab using Guid(53de5f0e74f5736458ec06358929d0ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8fa2783180f74580200d37a66224e634') in 0.016778 seconds 
-  Import took 0.019190 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 14.096703 seconds.
-  path: Assets/prefabPieces/BlackPiece/Bishop2 .prefab
-  artifactKey: Guid(3561dd1f219ab334ba7eedc3b2139d08) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/BlackPiece/Bishop2 .prefab using Guid(3561dd1f219ab334ba7eedc3b2139d08) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8b58d2a3a20172f63264ed8611696b76') in 0.022166 seconds 
-  Import took 0.024824 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 4.506519 seconds.
-  path: Assets/prefabPieces/BlackPiece/king.prefab
-  artifactKey: Guid(deaff7452bb9a20499d34a37daefa371) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/BlackPiece/king.prefab using Guid(deaff7452bb9a20499d34a37daefa371) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1bb8515a181678538b7579fd840ff854') in 0.020052 seconds 
-  Import took 0.022272 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 5.977462 seconds.
-  path: Assets/prefabPieces/BlackPiece/Knight2 .prefab
-  artifactKey: Guid(9a8cd53243a5b9e4e9f4fdbe5befbd56) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/BlackPiece/Knight2 .prefab using Guid(9a8cd53243a5b9e4e9f4fdbe5befbd56) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6d66954a12d021381522d7a0d377a00f') in 0.023424 seconds 
-  Import took 0.026005 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 7.597292 seconds.
-  path: Assets/prefabPieces/BlackPiece/Queen.prefab
-  artifactKey: Guid(eea8f5c2747fb0240befd9a07a7fd0ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/BlackPiece/Queen.prefab using Guid(eea8f5c2747fb0240befd9a07a7fd0ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dcf67037111cd436b6077a7aea3fe81b') in 0.022842 seconds 
-  Import took 0.025373 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 7.225711 seconds.
-  path: Assets/prefabPieces/BlackPiece/Rook1 .prefab
-  artifactKey: Guid(e229ca9891e9d5a43b4136c773ca6bff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/BlackPiece/Rook1 .prefab using Guid(e229ca9891e9d5a43b4136c773ca6bff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a012a71ca9d0dbc13f3112e92491b682') in 0.010763 seconds 
-  Import took 0.013184 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 3.774135 seconds.
-  path: Assets/prefabPieces/BlackPiece/Rook2 .prefab
-  artifactKey: Guid(3167dee90477056429f7752a0b78045c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/BlackPiece/Rook2 .prefab using Guid(3167dee90477056429f7752a0b78045c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f24fb32715c89be467a07ca24586b3e6') in 0.019469 seconds 
-  Import took 0.021761 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 2.898976 seconds.
-  path: Assets/prefabPieces/BlackPiece/soldier_1 1 .prefab
-  artifactKey: Guid(e42119734488a984fb9a353363fc7282) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/BlackPiece/soldier_1 1 .prefab using Guid(e42119734488a984fb9a353363fc7282) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3ec9383667e6fd6b36babcf3fa2da240') in 0.012915 seconds 
-  Import took 0.015619 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 12.402739 seconds.
-  path: Assets/prefabPieces/BlackPiece/soldier_2 1 .prefab
-  artifactKey: Guid(d8e4f8a15bb853e4e90176e0f08cdd5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/prefabPieces/BlackPiece/soldier_2 1 .prefab using Guid(d8e4f8a15bb853e4e90176e0f08cdd5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dc6b92ce67d4df4693ae97e90d3d0b37') in 0.012861 seconds 
-  Import took 0.015017 seconds .
-
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 AssetImportWorkerClient::OnTransportError - code=2 error=End of file

@@ -51,17 +51,13 @@ public class GameEngine : MonoBehaviour
     // init the Dictionary<short, GameObject> PiecesList to get EASY access to UI piece and control them
     private void initPieceList()
     {
-        GameObject a = Instantiate(ListObjBlackPieces[0]);
-        piecesListHash.Add(8, a);
-
-
-       /* for(short i = 0, j = 48; i < 16; i++, j++)
+        for (short i = 0, j = 48; i < 16; i++, j++)
         {
-            GameObject whiteObjPiece = Instantiate(ListObjWhitePieces[i]);
-            GameObject blackObjPiece = Instantiate(ListObjBlackPieces[i]);
+            GameObject whiteObjPiece = ListObjWhitePieces[i];
+            GameObject blackObjPiece = ListObjBlackPieces[i];
             piecesListHash.Add(i, whiteObjPiece);
             piecesListHash.Add(j, blackObjPiece);
-        }*/
+        }
     }
 
     private void transGamePiece(short i_source, short i_destintion) 
