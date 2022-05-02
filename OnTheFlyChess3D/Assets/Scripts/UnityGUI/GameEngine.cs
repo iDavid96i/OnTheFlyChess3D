@@ -15,7 +15,10 @@ public class GameEngine : MonoBehaviour
     private Tile source; 
     private Tile destination;
 
+
     MoveStrategy strategy = new MiniMax(3);
+
+    private Queue<PiecesTpye> turnQueue = new Queue<PiecesTpye>();
 
     public int x = -1; // Coordinate on the board 
     public int y = -1; // Coordinate on the board
@@ -23,26 +26,24 @@ public class GameEngine : MonoBehaviour
     void Start()
     {
         initPieceList();
-        TEST_FOR_TRANS_POSITION();
         //initUser();
     }
-    private void TEST_FOR_TRANS_POSITION()
-    {
-        // white first move
-     
-        transGamePiece(8, 16);
-
-    }
+   
 
 
     void Update()
     {
         gameProgress();
     }
+
     private void gameProgress()
     {
         
+
+
     }
+
+
     private void initUser()
     {
         Instantiate(user); 
@@ -63,11 +64,12 @@ public class GameEngine : MonoBehaviour
     private void transGamePiece(short i_source, short i_destintion) 
     {
         
-        int[] temp = getIndex(i_destintion);
-        piecesListHash[i_source].transform.position = new Vector3(temp[0], 0.5f, temp[1]);
+        int[] temp = getConvertPoint(i_destintion);
+
+        piecesListHash[i_source].transform.position = new Vector3(temp[0], 0.4f, temp[1]);
         changeKeyValueOfPieceDictionary(i_source, i_destintion);
     }
-    private int[] getIndex(int i_index)
+    private int[] getConvertPoint(int i_index)
     {
         return new int[] { i_index / 8, i_index % 8 };
     }
