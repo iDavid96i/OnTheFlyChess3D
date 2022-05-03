@@ -31,7 +31,8 @@ public class GameEngine : MonoBehaviour
 
     public int pointX = -1; // Coordinate on the board 
     public int pointY = -1; // Coordinate on the board
-
+    public bool first = false, second;
+   
     void Start()
     {
         initPieceList();
@@ -71,7 +72,7 @@ public class GameEngine : MonoBehaviour
         if(turnQueue.Peek() == PiecesTpye.White)
         {
             Debug.Log("im in White");
-            BothMove();
+            bothMove();
             turnQueue.Dequeue();
         }
         else if(turnQueue.Peek() == PiecesTpye.User)
@@ -79,14 +80,17 @@ public class GameEngine : MonoBehaviour
             if (MyTimer.getTimer())
             {
                 Debug.Log("im in User");
-                MyTimer.startTimer();
+                UpdateMouseCoordinates();
+                userMove();
+
                 turnQueue.Dequeue();
+                MyTimer.startTimer();
             }
         }
         else if(turnQueue.Peek() == PiecesTpye.Black)
         {
             Debug.Log("im in Black");
-            BothMove();
+            bothMove();
             turnQueue.Dequeue();
         }
 
@@ -95,9 +99,21 @@ public class GameEngine : MonoBehaviour
             initializePlayerTurn();
         }
     }
-    // Both make move
-    private void BothMove()
+    // user make move
+    private void userMove()
     {
+        if(pointX >= 0 && pointY >= 0 && pointX < 8 && pointY < 8 && second)
+        {
+
+           
+        }  
+    }
+
+    // Both make move
+    private void bothMove()
+    {
+        // TODO: need to ADD Knowing opening move 
+
         byte source;
         byte destination;
         Tile destTileForDestroy;
@@ -135,10 +151,16 @@ public class GameEngine : MonoBehaviour
             return;
 
         RaycastHit hit;
-        if (Physics.Raycast(Camera.main.ScreenPointToRay(Input.mousePosition), out hit, 25.0f, LayerMask.GetMask("Tile")))
+
+        if (Physics.Raycast(Camera.main.ScreenPointToRay(Input.mousePosition), out hit, 25.0f, LayerMask.GetMask("Tile", "User")))
         {
             pointX = (int)hit.point.x;
             pointY = (int)hit.point.z;
+            if (first)
+            {
+                second = true;
+            }
+            first = true;
         }
         else
         {
@@ -151,9 +173,9 @@ public class GameEngine : MonoBehaviour
     private void initializePlayerTurn()
     {
         turnQueue.Enqueue(PiecesTpye.White);
-        //turnQueue.Enqueue(PiecesTpye.User);
+        turnQueue.Enqueue(PiecesTpye.User);
         turnQueue.Enqueue(PiecesTpye.Black);
-        //turnQueue.Enqueue(PiecesTpye.User);
+        turnQueue.Enqueue(PiecesTpye.User);
     }
     // init User position
     private void initUser()
