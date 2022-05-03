@@ -78,11 +78,6 @@ public abstract class Player
     }
     public bool isMoveLegal(Move i_move)
     {
-        Debug.Log("inside - ");
-        Debug.Log(getActivePieces().Count);
-        Debug.Log(getPlayerColor());
-        
-
         for(int i = 0; i < getActivePieces().Count; i++)
         {
             List<Move> move = m_legalMoves[i];

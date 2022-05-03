@@ -71,6 +71,7 @@
     <Compile Include="Assets\Scripts\Player\WhitePlayer.cs" />
     <Compile Include="Assets\Scripts\Player\BlackPlayer.cs" />
     <Compile Include="Assets\Scripts\Player\MoveTransition.cs" />
+    <Compile Include="Assets\Scripts\UnityGUI\MouseControl.cs" />
     <Compile Include="Assets\Scripts\AI\StandardBoardEvaluator.cs" />
     <Compile Include="Assets\Scripts\Enums\PiecesType.cs" />
     <Compile Include="Assets\Scripts\Enums\MoveStatus.cs" />

@@ -17,7 +17,7 @@ public class iMoveStatus
 
    public static bool LEVAES_PLAYER_IN_CHECK() { return false; }
 }
-public class myTimer
+public class MyTimer
 {
     public static void startTimer()
     {

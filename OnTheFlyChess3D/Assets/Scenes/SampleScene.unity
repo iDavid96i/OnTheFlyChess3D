@@ -194,6 +194,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn5Black
       objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
 --- !u!1 &21955283 stripped
@@ -272,6 +280,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn6Black
       objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
 --- !u!1 &114860994 stripped
@@ -298,6 +314,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bishop2Black
       objectReference: {fileID: 0}
+    - target: {fileID: 5438076877431507831, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 5438076877431507831, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_TagString
+      value: Bishop
+      objectReference: {fileID: 0}
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_RootOrder
       value: 3
@@ -312,7 +336,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.5
+      value: 0.46
       objectReference: {fileID: 0}
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_LocalPosition.z
@@ -345,6 +369,14 @@ PrefabInstance:
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6594866780609502673, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8512312245708904870, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
@@ -424,6 +456,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn4Black
       objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
 --- !u!1 &171648811 stripped
@@ -447,6 +487,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Knight2White
       objectReference: {fileID: 0}
+    - target: {fileID: 159936328274869173, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 159936328274869173, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
+      propertyPath: m_TagString
+      value: Knight
+      objectReference: {fileID: 0}
     - target: {fileID: 4377246228188952056, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_RootOrder
       value: 31
@@ -469,7 +517,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4377246228188952056, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.56000006
+      value: 0.544
       objectReference: {fileID: 0}
     - target: {fileID: 4377246228188952056, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_LocalPosition.z
@@ -503,6 +551,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9100849817132181407, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
 --- !u!1001 &396627708
@@ -524,9 +576,21 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bishop1Black
       objectReference: {fileID: 0}
+    - target: {fileID: 5438076877431507831, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 5438076877431507831, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_TagString
+      value: Bishop
+      objectReference: {fileID: 0}
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_RootOrder
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -534,7 +598,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.4499998
+      value: 0.46
       objectReference: {fileID: 0}
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_LocalPosition.z
@@ -567,6 +631,14 @@ PrefabInstance:
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6594866780609502673, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8512312245708904870, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
@@ -646,6 +718,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn2Black
       objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
 --- !u!1 &401910651 stripped
@@ -724,6 +804,14 @@ PrefabInstance:
     - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
       propertyPath: m_Name
       value: Pawn8White
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
@@ -828,6 +916,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bishop2White
       objectReference: {fileID: 0}
+    - target: {fileID: 5438076877431507831, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5438076877431507831, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_TagString
+      value: Bishop
+      objectReference: {fileID: 0}
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_RootOrder
       value: 27
@@ -838,11 +934,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.5
+      value: 0.46
       objectReference: {fileID: 0}
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_LocalPosition.z
@@ -875,6 +971,14 @@ PrefabInstance:
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6594866780609502673, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8512312245708904870, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
@@ -981,6 +1085,22 @@ PrefabInstance:
     - target: {fileID: 113701117255386749, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
       propertyPath: m_Name
       value: Rook2White
+      objectReference: {fileID: 0}
+    - target: {fileID: 113701117255386749, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 113701117255386749, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_TagString
+      value: Rook
+      objectReference: {fileID: 0}
+    - target: {fileID: 1532630931744741167, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1959634514650585408, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6138654912817094770, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
       propertyPath: m_RootOrder
@@ -1107,6 +1227,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn3White
       objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
 --- !u!1001 &904737257
@@ -1168,9 +1296,29 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5367094641691903542, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5593810820028127531, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6571727650353837190, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 8524160607271066678, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
       propertyPath: m_Name
       value: KingWhite
+      objectReference: {fileID: 0}
+    - target: {fileID: 8524160607271066678, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8524160607271066678, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
+      propertyPath: m_TagString
+      value: King
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
@@ -1246,6 +1394,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn5White
       objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
 --- !u!1 &963194225
@@ -1259,6 +1415,7 @@ GameObject:
   - component: {fileID: 963194228}
   - component: {fileID: 963194227}
   - component: {fileID: 963194226}
+  - component: {fileID: 963194229}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1331,6 +1488,23 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 38
   m_LocalEulerAnglesHint: {x: 36.116, y: -1.792, z: -1.506}
+--- !u!114 &963194229
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 963194225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d0be6a3e46afc04b9405e10e3cb709f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  moveSpeed: 1
+  moveSpeed2: 0.5
+  moveScroll: 8
+  moveM: 325
+  moveR: 324
 --- !u!1001 &967312471
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1397,6 +1571,14 @@ PrefabInstance:
     - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
       propertyPath: m_Name
       value: Pawn1White
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
@@ -1492,6 +1674,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn7White
       objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
 --- !u!1 &1179112260 stripped
@@ -1570,6 +1760,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn1Black
       objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
 --- !u!1001 &1355655944
@@ -1579,6 +1777,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 382203733197856733, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3089031292801805253, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 3321269943187552411, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
       propertyPath: m_RootOrder
       value: 7
@@ -1634,6 +1840,18 @@ PrefabInstance:
     - target: {fileID: 6771401472558981273, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
       propertyPath: m_Name
       value: QueenBlack
+      objectReference: {fileID: 0}
+    - target: {fileID: 6771401472558981273, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6771401472558981273, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
+      propertyPath: m_TagString
+      value: Queen
+      objectReference: {fileID: 0}
+    - target: {fileID: 9195308151375570246, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
@@ -1713,6 +1931,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn8Black
       objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
 --- !u!1 &1357543419 stripped
@@ -1750,6 +1976,30 @@ PrefabInstance:
     - target: {fileID: 113701117255386749, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
       propertyPath: m_Name
       value: Rook1Black
+      objectReference: {fileID: 0}
+    - target: {fileID: 113701117255386749, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 113701117255386749, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_TagString
+      value: Rook
+      objectReference: {fileID: 0}
+    - target: {fileID: 947410303754385792, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.0019
+      objectReference: {fileID: 0}
+    - target: {fileID: 947410303754385792, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.0231
+      objectReference: {fileID: 0}
+    - target: {fileID: 1532630931744741167, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1959634514650585408, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 1998821576990529644, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -1888,6 +2138,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn3Black
       objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
 --- !u!1 &1595207490 stripped
@@ -1902,6 +2160,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 382203733197856733, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3089031292801805253, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 3321269943187552411, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
       propertyPath: m_RootOrder
       value: 29
@@ -1949,6 +2215,18 @@ PrefabInstance:
     - target: {fileID: 6771401472558981273, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
       propertyPath: m_Name
       value: 'QueenWhite '
+      objectReference: {fileID: 0}
+    - target: {fileID: 6771401472558981273, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6771401472558981273, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
+      propertyPath: m_TagString
+      value: Queen
+      objectReference: {fileID: 0}
+    - target: {fileID: 9195308151375570246, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: bf240b6c65e13794e96cb7ae171df6b8, type: 3}
@@ -2128,13 +2406,33 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5367094641691903542, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 5497096525063254003, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
       objectReference: {fileID: 2100000, guid: ac321f41255821342a0af9cd6c940234, type: 2}
+    - target: {fileID: 5593810820028127531, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6571727650353837190, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 8524160607271066678, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
       propertyPath: m_Name
       value: KingBlack
+      objectReference: {fileID: 0}
+    - target: {fileID: 8524160607271066678, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8524160607271066678, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
+      propertyPath: m_TagString
+      value: King
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
@@ -2232,7 +2530,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1696389561}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.436, z: 0}
+  m_LocalPosition: {x: 0, y: -0.43, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
@@ -2309,6 +2607,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn7Black
       objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
 --- !u!1 &1704245891 stripped
@@ -2383,6 +2689,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn6White
       objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
 --- !u!1 &1795993002 stripped
@@ -2436,8 +2750,9 @@ MonoBehaviour:
   - {fileID: 124866487}
   - {fileID: 1867198619}
   - {fileID: 2030225305}
-  x: -1
-  y: -1
+  objTile: {fileID: 1696389561}
+  pointX: -1
+  pointY: -1
 --- !u!1001 &1863165349
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2505,6 +2820,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn2White
       objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
 --- !u!1001 &1867198617
@@ -2517,6 +2840,14 @@ PrefabInstance:
     - target: {fileID: 159936328274869173, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_Name
       value: Knight2Black
+      objectReference: {fileID: 0}
+    - target: {fileID: 159936328274869173, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 159936328274869173, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
+      propertyPath: m_TagString
+      value: Knight
       objectReference: {fileID: 0}
     - target: {fileID: 2504932499755011895, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -2544,7 +2875,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4377246228188952056, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.55999994
+      value: 0.544
       objectReference: {fileID: 0}
     - target: {fileID: 4377246228188952056, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2577,6 +2908,10 @@ PrefabInstance:
     - target: {fileID: 4377246228188952056, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9100849817132181407, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
@@ -2665,6 +3000,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bishop1White
       objectReference: {fileID: 0}
+    - target: {fileID: 5438076877431507831, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5438076877431507831, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_TagString
+      value: Bishop
+      objectReference: {fileID: 0}
     - target: {fileID: 5876540867702327462, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
       propertyPath: m_RootOrder
       value: 30
@@ -2709,6 +3052,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6594866780609502673, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8512312245708904870, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 83e5f1124a4581149b55d3e4541c8fe4, type: 3}
 --- !u!1001 &2020686042
@@ -2721,6 +3072,14 @@ PrefabInstance:
     - target: {fileID: 159936328274869173, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_Name
       value: Knight1White
+      objectReference: {fileID: 0}
+    - target: {fileID: 159936328274869173, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 159936328274869173, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
+      propertyPath: m_TagString
+      value: Knight
       objectReference: {fileID: 0}
     - target: {fileID: 4377246228188952056, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_RootOrder
@@ -2778,6 +3137,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9100849817132181407, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
 --- !u!1001 &2020978440
@@ -2790,6 +3153,22 @@ PrefabInstance:
     - target: {fileID: 113701117255386749, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
       propertyPath: m_Name
       value: Rook1White
+      objectReference: {fileID: 0}
+    - target: {fileID: 113701117255386749, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 113701117255386749, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_TagString
+      value: Rook
+      objectReference: {fileID: 0}
+    - target: {fileID: 1532630931744741167, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1959634514650585408, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6138654912817094770, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
       propertyPath: m_RootOrder
@@ -2859,6 +3238,22 @@ PrefabInstance:
     - target: {fileID: 113701117255386749, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
       propertyPath: m_Name
       value: Rook2Black
+      objectReference: {fileID: 0}
+    - target: {fileID: 113701117255386749, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 113701117255386749, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_TagString
+      value: Rook
+      objectReference: {fileID: 0}
+    - target: {fileID: 1532630931744741167, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1959634514650585408, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 1998821576990529644, guid: 3ce861a1d97f6e14eab46c9b860961b3, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -3067,6 +3462,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn4White
       objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
+      propertyPath: m_TagString
+      value: Pawn
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
 --- !u!1001 &2146511109
@@ -3079,6 +3482,14 @@ PrefabInstance:
     - target: {fileID: 159936328274869173, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_Name
       value: Knight1Black
+      objectReference: {fileID: 0}
+    - target: {fileID: 159936328274869173, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 159936328274869173, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
+      propertyPath: m_TagString
+      value: Knight
       objectReference: {fileID: 0}
     - target: {fileID: 2504932499755011895, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -3106,7 +3517,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4377246228188952056, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.55999994
+      value: 0.544
       objectReference: {fileID: 0}
     - target: {fileID: 4377246228188952056, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3139,6 +3550,10 @@ PrefabInstance:
     - target: {fileID: 4377246228188952056, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9100849817132181407, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e85741122306fcb4cb24a7628e3f76f1, type: 3}

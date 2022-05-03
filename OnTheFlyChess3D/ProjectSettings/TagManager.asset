@@ -5,6 +5,12 @@ TagManager:
   serializedVersion: 2
   tags:
   - Tile
+  - Pawn
+  - Rook
+  - Bishop
+  - Knight
+  - Queen
+  - King
   layers:
   - Default
   - TransparentFX
@@ -12,8 +18,8 @@ TagManager:
   - Tile
   - Water
   - UI
-  - 
-  - 
+  - White
+  - Black
   - 
   - 
   - 
