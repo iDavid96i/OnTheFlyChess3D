@@ -12,12 +12,14 @@ public class GameEngine : MonoBehaviour
     public List<GameObject> ListObjWhitePieces;
     public List<GameObject> ListObjBlackPieces;
     public GameObject objTile;
+    public GameObject userObj;
 
-    // control unity objects by code
+    // control unity Piece by code
     private Dictionary<short, GameObject> piecesListHash = new Dictionary<short, GameObject>(32);
+
+    //user details
     private User user;
-    private List<GameObject> ListObjTiles;
-    
+
     // logic Board 
     private Board logicBoard = Board.createStandardBoard();
     //private Tile source; 
@@ -26,20 +28,21 @@ public class GameEngine : MonoBehaviour
     // Bot 
     MoveStrategy strategy = new MiniMax(3);
 
-    //
+    // Queue for turn's
     private Queue<PiecesTpye> turnQueue = new Queue<PiecesTpye>();
 
+    // to check if it's a legal step
+    private short userDestination = -1;
+
     public int pointX = -1; // Coordinate on the board 
-    public int pointY = -1; // Coordinate on the board
-    public bool first = false, second;
-   
+    public int pointZ = -1; // Coordinate on the board
+
     void Start()
     {
         initPieceList();
         initializePlayerTurn();
         initGameObjTiles();
-
-        //initUser();
+ 
         //MyTimer.startTimer();
 
         // *** test ***
@@ -56,12 +59,7 @@ public class GameEngine : MonoBehaviour
           transGamePiece(6, 24);
           transGamePiece(7, 26);
           transGamePiece(8, 30);*/
-
-
     }
-
-
-
     void Update()
     {
         turnEngine();
@@ -77,15 +75,9 @@ public class GameEngine : MonoBehaviour
         }
         else if(turnQueue.Peek() == PiecesTpye.User)
         {
-            if (MyTimer.getTimer())
-            {
-                Debug.Log("im in User");
-                UpdateMouseCoordinates();
-                userMove();
-
-                turnQueue.Dequeue();
-                MyTimer.startTimer();
-            }
+            Debug.Log("im in User");
+            UpdateMouseCoordinates();
+           // turnQueue.Dequeue();
         }
         else if(turnQueue.Peek() == PiecesTpye.Black)
         {
@@ -99,16 +91,6 @@ public class GameEngine : MonoBehaviour
             initializePlayerTurn();
         }
     }
-    // user make move
-    private void userMove()
-    {
-        if(pointX >= 0 && pointY >= 0 && pointX < 8 && pointY < 8 && second)
-        {
-
-           
-        }  
-    }
-
     // Both make move
     private void bothMove()
     {
@@ -154,20 +136,30 @@ public class GameEngine : MonoBehaviour
 
         if (Physics.Raycast(Camera.main.ScreenPointToRay(Input.mousePosition), out hit, 25.0f, LayerMask.GetMask("Tile", "User")))
         {
-            pointX = (int)hit.point.x;
-            pointY = (int)hit.point.z;
-            if (first)
+           
+            Vector3 tempCoord = hit.collider.transform.position;
+            pointX = (int)tempCoord.x;
+            pointZ = (int)tempCoord.z;
+            if (pointX >= 0 && pointZ >= 0 && pointX < 8 && pointZ < 8)
             {
-                second = true;
+                if (Input.GetMouseButtonDown(0)) // clicked in left click mouse code - 0
+                {
+                    moveUser();
+                }
             }
-            first = true;
         }
         else
         {
             pointX = -1;
-            pointY = -1;
+            pointZ = -1;
         }
         
+    }
+    // trans user function 
+    private void moveUser()
+    {
+        float pointY = 0.077f;
+        userObj.transform.position = new Vector3(pointX, pointY, pointZ);
     }
     // queue for turn step
     private void initializePlayerTurn()
@@ -176,11 +168,6 @@ public class GameEngine : MonoBehaviour
         turnQueue.Enqueue(PiecesTpye.User);
         turnQueue.Enqueue(PiecesTpye.Black);
         turnQueue.Enqueue(PiecesTpye.User);
-    }
-    // init User position
-    private void initUser()
-    {
-        Instantiate(user); 
     }
     // Destroy gameObj piece
     private void myDestroyGameObj(byte i_destintion)
@@ -201,16 +188,15 @@ public class GameEngine : MonoBehaviour
     // transform gameObj position
     private void transGamePiece(byte i_source, byte i_destintion) 
     {
-        int[] transPointsXY = getConvertPoint(i_destintion);
+        int[] transPointsXY = getConvertPoints(i_destintion);
         float transPointY = getYpointByTypePiece(i_source);
         piecesListHash[i_source].transform.position = new Vector3(transPointsXY[0], transPointY, transPointsXY[1]);
         changeKeyValueOfPieceDictionary(i_source, i_destintion);
     }
     // conver point from logic board to points X Y 
-    private int[] getConvertPoint(byte i_index)
-    {
-        return new int[] { i_index / 8, i_index % 8 };
-    }
+    private int[] getConvertPoints(byte i_index) { return new int[] { i_index / 8, i_index % 8 }; }
+    // return a position from two index's
+    private int getConvertIndex(int x, int y) { return (8 * x) + y; }
     private float getYpointByTypePiece(byte i_source)
     {
         GameObject pieceByTag = piecesListHash[i_source];
@@ -244,7 +230,6 @@ public class GameEngine : MonoBehaviour
         GameObject piece = piecesListHash[i_source];
         piecesListHash.Remove(i_source);
         piecesListHash.Add(i_destintion, piece);
-        Debug.LogWarning(" src: " + i_source + " dis: " + i_destintion);
     }
     // init the Dictionary<short, GameObject> PiecesList to get EASY access to UI piece and control them
     private void initPieceList()
@@ -262,14 +247,14 @@ public class GameEngine : MonoBehaviour
     {
         GameObject initTile;
         Vector3 setTilePosition = Vector3.zero;
-        float pointY = -0.45f;
-
+        float pointY = -0.364f;
         for (byte i = 0; i < 8; i++)
         {
             for(byte j = 0; j < 8; j++ )
             {
                 initTile = Instantiate(objTile);
                 initTile.transform.position = new Vector3(i, pointY, j);
+                initTile.transform.localScale = new Vector3(1,1f,1);
             }
         }
     }

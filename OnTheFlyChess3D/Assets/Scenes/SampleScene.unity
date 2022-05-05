@@ -1602,6 +1602,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 8524160607271066678, guid: 6f3b41c7c255d2f44bd3096a29d1ba5a, type: 3}
   m_PrefabInstance: {fileID: 904737257}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1126615527 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 6eff60a2bdc57674db4a09f8391bcf1f, type: 3}
+  m_PrefabInstance: {fileID: 1276094979}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1156949918 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7658198881621826832, guid: 5ef83925f4afca941bf19edd7d26ee3d, type: 3}
@@ -3191,8 +3196,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1696389561}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.43, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0, y: 0.096, z: 0}
+  m_LocalScale: {x: 1, y: 0.1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
   m_RootOrder: 37
@@ -3412,10 +3417,9 @@ MonoBehaviour:
   - {fileID: 1867198619}
   - {fileID: 2030225305}
   objTile: {fileID: 1696389561}
+  userObj: {fileID: 1126615527}
   pointX: -1
-  pointY: -1
-  first: 0
-  second: 0
+  pointZ: -1
 --- !u!1001 &1863165349
 PrefabInstance:
   m_ObjectHideFlags: 0
