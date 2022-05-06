@@ -18,12 +18,12 @@ public class GameEngine : MonoBehaviour
     private Dictionary<short, GameObject> piecesListHash = new Dictionary<short, GameObject>(32);
 
     //user details
-    private User user;
+    private User user = new User(3f, 0.077f, 5f);
+    // user lock of first check legal move
+    private bool firstCheck = true;
 
     // logic Board 
     private Board logicBoard = Board.createStandardBoard();
-    //private Tile source; 
-    //private Tile destination;
 
     // Bot 
     MoveStrategy strategy = new MiniMax(3);
@@ -86,6 +86,11 @@ public class GameEngine : MonoBehaviour
             turnQueue.Dequeue();
         }
 
+        /*if (gameEnd())
+        {
+            // stop the game cuz any event
+        }*/
+
         if(turnQueue.Count == 0)
         {
             initializePlayerTurn();
@@ -144,7 +149,18 @@ public class GameEngine : MonoBehaviour
             {
                 if (Input.GetMouseButtonDown(0)) // clicked in left click mouse code - 0
                 {
-                    moveUser();
+                    if (firstCheck)
+                    {
+                        user.makeLegalMoves(logicBoard);
+                        firstCheck = false;
+                    }
+
+                    if (user.isLegalMove(pointX, pointZ))
+                    {
+                        user.moveUser(userObj, pointX, pointZ);
+                        firstCheck = true;
+                    }
+
                 }
             }
         }
@@ -195,8 +211,7 @@ public class GameEngine : MonoBehaviour
     }
     // conver point from logic board to points X Y 
     private int[] getConvertPoints(byte i_index) { return new int[] { i_index / 8, i_index % 8 }; }
-    // return a position from two index's
-    private int getConvertIndex(int x, int y) { return (8 * x) + y; }
+
     private float getYpointByTypePiece(byte i_source)
     {
         GameObject pieceByTag = piecesListHash[i_source];
