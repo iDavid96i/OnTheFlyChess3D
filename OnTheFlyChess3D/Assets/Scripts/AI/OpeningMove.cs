@@ -30,6 +30,10 @@ public class OpeningMove
         {
             return Move.MoveFactory.createMove(i_gameBoard, 1, 18);
         }
+        if(i_index == 4)
+        {
+            return Move.MoveFactory.createMove(i_gameBoard, 61, 25);
+        }
    
       
         return null;

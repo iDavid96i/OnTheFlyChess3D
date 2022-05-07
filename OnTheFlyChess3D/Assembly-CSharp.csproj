@@ -75,14 +75,17 @@
     <Compile Include="Assets\Scripts\AI\StandardBoardEvaluator.cs" />
     <Compile Include="Assets\Scripts\Enums\PiecesType.cs" />
     <Compile Include="Assets\Scripts\Enums\MoveStatus.cs" />
+    <Compile Include="Assets\Scripts\UnityGUI\EndGameState.cs" />
     <Compile Include="Assets\Scripts\AI\OpeningMove.cs" />
     <Compile Include="Assets\Scripts\AI\MoveStrategy.cs" />
     <Compile Include="Assets\Scripts\AI\BoardEvaluator.cs" />
     <Compile Include="Assets\Scripts\Player\Player.cs" />
+    <Compile Include="Assets\Scripts\UnityGUI\GUIMoveEvent.cs" />
     <Compile Include="Assets\Scripts\Pieces\Piece.cs" />
     <Compile Include="Assets\Scripts\Pieces\Bishop.cs" />
     <Compile Include="Assets\Scripts\board\BoardUtils.cs" />
     <Compile Include="Assets\Scripts\AI\MiniMax.cs" />
+    <Compile Include="Assets\Scripts\UnityGUI\BoardCombin.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

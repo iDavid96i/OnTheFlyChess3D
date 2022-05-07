@@ -26,13 +26,17 @@ public class GameEngine : MonoBehaviour
     private byte botStepMove = 0;
 
     // Bot 
-    MoveStrategy strategy = new MiniMax(3);
+    MoveStrategy strategy = new MiniMax(4);
 
     // Queue for turn's
     private Queue<PiecesTpye> turnQueue = new Queue<PiecesTpye>();
 
     public int pointX = -1; // Coordinate on the board 
     public int pointZ = -1; // Coordinate on the board
+
+    // object of end game 
+    private EndGameState endGameObjState = new EndGameState();
+
 
     void Start()
     {
@@ -66,7 +70,6 @@ public class GameEngine : MonoBehaviour
     {
         if(turnQueue.Peek() == PiecesTpye.White)
         {
-            Debug.Log("im in White");
             bothMove();
             turnQueue.Dequeue();
         }
@@ -76,15 +79,26 @@ public class GameEngine : MonoBehaviour
         }
         else if(turnQueue.Peek() == PiecesTpye.Black)
         {
-            Debug.Log("im in Black");
             bothMove();
             turnQueue.Dequeue();
         }
 
-        /*if (gameEnd())
+        if (endGameObjState.getIsGameEnd()) //game end 
         {
-            // stop the game cuz any event
-        }*/
+          
+            Debug.LogError("******** game end! ********");
+            if (endGameObjState.getIsUserLose())
+            {
+                // exit game 
+            }
+
+            if (endGameObjState.getIsBotLose())
+            {
+                // exit game 
+            }
+
+
+        }
 
         if(turnQueue.Count == 0)
         {
@@ -94,12 +108,13 @@ public class GameEngine : MonoBehaviour
     // Both make move
     private void bothMove()
     {
-        byte source;
-        byte destination;
         Move aiMove;
         Tile destTileForDestroy;
-
-        if(botStepMove < 4)
+        MoveTransition transition;
+        byte source;
+        byte destination;
+        
+        if(botStepMove < 5)
         {
             aiMove = botMovesObj.firstKnowingOpening(logicBoard, botStepMove);
             botStepMove++;
@@ -110,7 +125,7 @@ public class GameEngine : MonoBehaviour
           
         }
 
-        MoveTransition transition = logicBoard.currentPlayer().makeMove(aiMove);
+        transition = logicBoard.currentPlayer().makeMove(aiMove);
 
         if (transition.getMoveStatus())
         {
@@ -124,18 +139,30 @@ public class GameEngine : MonoBehaviour
             {
                 myDestroyGameObj(destination);
             }
-            transGamePiece(source, destination);    
+            
+            if(user.getUserCoord() == destination)
+            {
+                // user lose
+                endGameObjState.setIsUserLose();
+            }
+
+            if (logicBoard.m_currentPlayer.isInCheckMake())
+            {
+                // user win - bot lose
+                endGameObjState.setIsBotLose();
+            }
+
+            transGamePiece(source, destination);
+
         }
         else
         {
             Debug.LogError("transition failed!");
         }
+
+        Debug.LogWarning("test pass: " + testBoard());
     }
     // define X and Y positoin by Mouse
-    // store the X and Y position on the board by click
-    // saving the positing on filds:
-    // pointX
-    // pointX
     private void UpdateMouseCoordinates()
     {
         if (!Camera.main)
@@ -207,9 +234,10 @@ public class GameEngine : MonoBehaviour
         float transPointY = getYpointByTypePiece(i_source);
         piecesListHash[i_source].transform.position = new Vector3(transPointsXY[0], transPointY, transPointsXY[1]);
         changeKeyValueOfPieceDictionary(i_source, i_destintion);
+        Debug.Log("change: " + "X: " + transPointsXY[0] + " Z: " + transPointsXY[1] + " source: " + i_source + " destination : " + i_destintion);
     }
     // conver point from logic board to points X Y 
-    private int[] getConvertPoints(byte i_index) { return new int[] { i_index / 8, i_index % 8 }; }
+    private int[] getConvertPoints(byte i_index) { return BoardCombin.getPointVirtual(i_index); }
 
     private float getYpointByTypePiece(byte i_source)
     {
@@ -273,6 +301,21 @@ public class GameEngine : MonoBehaviour
         }
     }
 
-    // test / compare unity board and logic board 
-   
+    private bool testBoard()
+    {
+       int size = piecesListHash.Count;
+        Builder b = logicBoard.getBuilderConfig(); 
+       for (short i = 0; i < size; i++)
+        {
+            short n = b.boardConfig[i].Key;
+
+            if(!(piecesListHash.ContainsKey(n)) )
+            {
+                Debug.LogError("TEST FAILED KEY : " + n);
+                return false;
+            }
+        }   
+
+       return true;
+    }
 }

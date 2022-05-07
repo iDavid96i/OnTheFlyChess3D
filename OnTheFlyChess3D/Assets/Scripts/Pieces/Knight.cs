@@ -21,7 +21,7 @@ public class Knight : Piece
             if (BoardUtils.isValidTile(dataDestCoord))
             {
                 if (isFirstCol(this.m_piecePosition, i) || isSecondCol(this.m_piecePosition, i) ||
-                    isSecondCol(this.m_piecePosition, i) || isEightCol(this.m_piecePosition, i))
+                    isSevenCol(this.m_piecePosition, i) || isEightCol(this.m_piecePosition, i))
                 {
                     continue;
                 }

@@ -8,7 +8,7 @@ public class StandardBoardEvaluator : BoardEvaluator
     public static int CHECK_MATE_BONUS = 10000;
     public static int DEPTH_BONUS = 100;
     public static int CASTLE_BONUS = 60;
-    public static int ATTACK_MULTIPLIER = 1;
+    public static int ATTACK_MULTIPLIER = 2;
     public int evaluate(Board i_board, int i_depth)
     {
         return scorePlayer(i_board, i_board.whitePlayer(), i_depth) - 

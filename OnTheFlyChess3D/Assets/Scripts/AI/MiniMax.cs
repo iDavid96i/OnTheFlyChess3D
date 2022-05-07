@@ -29,24 +29,25 @@ public class MiniMax : MoveStrategy
 
         int numMoves = i_board.currentPlayer().getLegalMoves().Count;
 
-        for (int i = 0; i < i_board.currentPlayer().getLegalMoves().Count; i++)
+        for (int i = 0; i < numMoves; i++)
         {
             List<Move> m = i_board.currentPlayer().getLegalMoves()[i];
+           
 
             foreach (Move move in m)
             {
                 MoveTransition moveTran = i_board.currentPlayer().makeMove(move);
                 if (moveTran.getMoveStatus())
                 {
-                    currentValue = i_board.currentPlayer().getPlayerColor() == PieceColor.WHITE ? min(moveTran.getTransitionBoard(), searchDepth - 1) :
-                                                                                                  max(moveTran.getTransitionBoard(), searchDepth - 1);
+                    currentValue = i_board.currentPlayer().getPlayerColor() == PieceColor.WHITE ? min(moveTran.getTransitionBoard(), searchDepth - 1, highestSeenvalue, lowestSeenValue) :
+                                                                                                  max(moveTran.getTransitionBoard(), searchDepth - 1, highestSeenvalue, lowestSeenValue);
 
-                    if(i_board.currentPlayer().getPlayerColor() == PieceColor.WHITE && currentValue >= highestSeenvalue)
+                    if(i_board.currentPlayer().getPlayerColor() == PieceColor.WHITE && currentValue > highestSeenvalue)
                     {
                         highestSeenvalue = currentValue;
                         bestMove = move;
                     }
-                    else if (i_board.currentPlayer().getPlayerColor() == PieceColor.BLACK && currentValue <= lowestSeenValue)
+                    else if (i_board.currentPlayer().getPlayerColor() == PieceColor.BLACK && currentValue < lowestSeenValue)
                     {
                         lowestSeenValue = currentValue;
                         bestMove = move;
@@ -58,13 +59,13 @@ public class MiniMax : MoveStrategy
         }
         return bestMove;
     }
-    public int min(Board i_board, int i_depth)
+    public int min(Board i_board, int i_depth, int i_highest, int i_lowest)
     {
         if(i_depth == 0 || isEndGameSenario(i_board))
         {
             return boardEvaluator.evaluate(i_board, i_depth);
         }
-        int lowestSeenValue = int.MaxValue;
+        int currentValue = i_lowest;
         
         for(int i = 0; i < i_board.currentPlayer().getLegalMoves().Count; i++)
         {
@@ -75,17 +76,17 @@ public class MiniMax : MoveStrategy
                 MoveTransition moveTran = i_board.currentPlayer().makeMove(move);
                 if (moveTran.getMoveStatus())
                 {
-                    int currentValue = max(moveTran.getTransitionBoard(), i_depth - 1);
-                    if(currentValue <= lowestSeenValue)
+                    currentValue = Mathf.Min(currentValue, max(moveTran.getTransitionBoard(), i_depth - 1, i_highest, currentValue));
+                    if(currentValue <= i_highest)
                     {
-                        lowestSeenValue = currentValue;
+                        return i_highest;
                     }
 
                 }
             }
 
         }
-        return lowestSeenValue;
+        return currentValue;
 
     }
     public static bool isEndGameSenario(Board i_board)
@@ -94,13 +95,13 @@ public class MiniMax : MoveStrategy
     }
 
 
-    public int max(Board i_board, int i_depth)
+    public int max(Board i_board, int i_depth, int i_highest, int i_lowest)
     {
         if (i_depth == 0 || isEndGameSenario(i_board))
         {
             return boardEvaluator.evaluate(i_board, i_depth);
         }
-        int highestSeenValue = int.MinValue;
+        int currentValue = i_highest;
 
         for (int i = 0; i < i_board.currentPlayer().getLegalMoves().Count; i++)
         {
@@ -111,16 +112,16 @@ public class MiniMax : MoveStrategy
                 MoveTransition moveTran = i_board.currentPlayer().makeMove(move);
                 if (moveTran.getMoveStatus())
                 {
-                    int currentValue = min(moveTran.getTransitionBoard(), i_depth - 1);
-                    if (currentValue >= highestSeenValue)
+                    currentValue = Mathf.Max(currentValue, min(moveTran.getTransitionBoard(), i_depth - 1, currentValue, i_lowest));
+                    if (currentValue >= i_lowest)
                     {
-                        highestSeenValue = currentValue;
+                        return i_lowest;
                     }
 
                 }
             }
 
         }
-        return highestSeenValue;
+        return currentValue;
     }
 }

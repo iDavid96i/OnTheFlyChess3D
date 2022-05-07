@@ -30,8 +30,11 @@ public class Board
 
     public Pawn enPassantPawn;
 
+    private Builder m_builder;
+
     public Board(Builder i_builder)
     {
+        m_builder = i_builder;
         gameBoard = createGameBoard(i_builder);
         whitePieces = calculateActivePieces(gameBoard, PieceColor.WHITE);
         blackPieces = calculateActivePieces(gameBoard, PieceColor.BLACK);
@@ -45,9 +48,6 @@ public class Board
         m_blackPlayer = new BlackPlayer(this, blackStandardLegalMoves, whiteStandardLegalMoves);
 
         m_currentPlayer = WhichColor.choosePlayer(m_whitePlayer, m_blackPlayer, i_builder.nextMoveMaker);
-
-
-
     }
     public Tile getTile(int i_tileCoordinate) { return gameBoard[i_tileCoordinate]; }
     public Player whitePlayer() { return m_whitePlayer; }
@@ -55,9 +55,8 @@ public class Board
     public List<Piece> getBlackPieces() { return blackPieces; }
     public List<Piece> getWhitePieces() { return whitePieces; }
     public Player currentPlayer() { return m_currentPlayer; }
-
     public Pawn getEnPassantPawn() { return enPassantPawn; }
-
+    public Builder getBuilderConfig() { return m_builder; }
     public List<List<Move>> calculateLegalMoves(List<Piece> i_pieces)
     {
         List<List<Move>> legalMove = new List<List<Move>>();
@@ -95,7 +94,7 @@ public class Board
         {
             tiles.Add(new EmptyTile(i));
         }
-        foreach(KeyValuePair<int, Piece> a in Builder.boardConfig)
+        foreach(KeyValuePair<short, Piece> a in i_builder.boardConfig)
         {
             tiles[a.Value.getPiecePosition()] = new OccupiedTile(a.Value.getPiecePosition(), a.Value); 
         }
@@ -149,17 +148,17 @@ public class Board
 // this class help us to build instance of the board (гевод) + build the chess board
 public class Builder
 {
-    public static List<KeyValuePair<int, Piece>> boardConfig;
+    public List<KeyValuePair<short, Piece>> boardConfig;
     public PieceColor nextMoveMaker;
     public Pawn enPassantPawn;
     public Builder()
     {
-        boardConfig = new List<KeyValuePair<int, Piece>>();
+        boardConfig = new List<KeyValuePair<short, Piece>>();
     }
     public Board build() { return new Board(this); }
     public Builder setPiece(Piece i_piece)
     {
-        boardConfig.Add(new KeyValuePair<int, Piece> (i_piece.getPiecePosition(), i_piece));
+        boardConfig.Add(new KeyValuePair<short, Piece> ((short)i_piece.getPiecePosition(), i_piece));
         return this;
     }
     public Builder setMoveMaker(PieceColor i_pieceColor)
