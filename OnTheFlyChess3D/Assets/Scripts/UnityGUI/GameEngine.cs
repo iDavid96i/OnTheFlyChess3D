@@ -1,11 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-
-
-
 // TODO: return the user queue turn
-
 public class GameEngine : MonoBehaviour
 {
     // gameObjects init from unity
@@ -17,7 +13,7 @@ public class GameEngine : MonoBehaviour
     // control unity Piece by code
     private Dictionary<short, GameObject> piecesListHash = new Dictionary<short, GameObject>(32);
 
-    //user details
+    // user details
     private User user = new User(3f, 0.077f, 5f);
     // user lock of first check legal move
     private bool firstCheck = true;
@@ -25,14 +21,15 @@ public class GameEngine : MonoBehaviour
     // logic Board 
     private Board logicBoard = Board.createStandardBoard();
 
+    // opening moves for both 
+    private OpeningMove botMovesObj = new OpeningMove();
+    private byte botStepMove = 0;
+
     // Bot 
     MoveStrategy strategy = new MiniMax(3);
 
     // Queue for turn's
     private Queue<PiecesTpye> turnQueue = new Queue<PiecesTpye>();
-
-    // to check if it's a legal step
-    private short userDestination = -1;
 
     public int pointX = -1; // Coordinate on the board 
     public int pointZ = -1; // Coordinate on the board
@@ -75,9 +72,7 @@ public class GameEngine : MonoBehaviour
         }
         else if(turnQueue.Peek() == PiecesTpye.User)
         {
-            Debug.Log("im in User");
             UpdateMouseCoordinates();
-           // turnQueue.Dequeue();
         }
         else if(turnQueue.Peek() == PiecesTpye.Black)
         {
@@ -99,13 +94,22 @@ public class GameEngine : MonoBehaviour
     // Both make move
     private void bothMove()
     {
-        // TODO: need to ADD Knowing opening move 
-
         byte source;
         byte destination;
+        Move aiMove;
         Tile destTileForDestroy;
 
-        Move aiMove = strategy.execute(logicBoard);
+        if(botStepMove < 4)
+        {
+            aiMove = botMovesObj.firstKnowingOpening(logicBoard, botStepMove);
+            botStepMove++;
+        }
+        else
+        {
+            aiMove = strategy.execute(logicBoard);
+          
+        }
+
         MoveTransition transition = logicBoard.currentPlayer().makeMove(aiMove);
 
         if (transition.getMoveStatus())
@@ -158,6 +162,7 @@ public class GameEngine : MonoBehaviour
                     if (user.isLegalMove(pointX, pointZ))
                     {
                         user.moveUser(userObj, pointX, pointZ);
+                        turnQueue.Dequeue();
                         firstCheck = true;
                     }
 
@@ -170,12 +175,6 @@ public class GameEngine : MonoBehaviour
             pointZ = -1;
         }
         
-    }
-    // trans user function 
-    private void moveUser()
-    {
-        float pointY = 0.077f;
-        userObj.transform.position = new Vector3(pointX, pointY, pointZ);
     }
     // queue for turn step
     private void initializePlayerTurn()
@@ -273,4 +272,7 @@ public class GameEngine : MonoBehaviour
             }
         }
     }
+
+    // test / compare unity board and logic board 
+   
 }
