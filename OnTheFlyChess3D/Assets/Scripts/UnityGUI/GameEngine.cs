@@ -26,7 +26,7 @@ public class GameEngine : MonoBehaviour
     private byte botStepMove = 0;
 
     // Bot 
-    MoveStrategy strategy = new MiniMax(4);
+    MiniMax strategy = new MiniMax(2);
 
     // Queue for turn's
     private Queue<PiecesTpye> turnQueue = new Queue<PiecesTpye>();
@@ -83,18 +83,21 @@ public class GameEngine : MonoBehaviour
             turnQueue.Dequeue();
         }
 
+
         if (endGameObjState.getIsGameEnd()) //game end 
         {
           
             Debug.LogError("******** game end! ********");
+            // TODO here
             if (endGameObjState.getIsUserLose())
             {
-                // exit game 
+                Debug.Break();
             }
 
             if (endGameObjState.getIsBotLose())
             {
-                // exit game 
+                Debug.Break(); 
+
             }
 
 
@@ -143,13 +146,15 @@ public class GameEngine : MonoBehaviour
             if(user.getUserCoord() == destination)
             {
                 // user lose
-                endGameObjState.setIsUserLose();
+                //endGameObjState.setIsUserLose();
+                //endGameObjState.setIsGameEnd();
             }
 
             if (logicBoard.m_currentPlayer.isInCheckMake())
             {
                 // user win - bot lose
                 endGameObjState.setIsBotLose();
+                endGameObjState.setIsGameEnd();
             }
 
             transGamePiece(source, destination);
@@ -207,9 +212,9 @@ public class GameEngine : MonoBehaviour
     private void initializePlayerTurn()
     {
         turnQueue.Enqueue(PiecesTpye.White);
-        turnQueue.Enqueue(PiecesTpye.User);
+        //turnQueue.Enqueue(PiecesTpye.User);
         turnQueue.Enqueue(PiecesTpye.Black);
-        turnQueue.Enqueue(PiecesTpye.User);
+        //turnQueue.Enqueue(PiecesTpye.User);
     }
     // Destroy gameObj piece
     private void myDestroyGameObj(byte i_destintion)
@@ -234,7 +239,8 @@ public class GameEngine : MonoBehaviour
         float transPointY = getYpointByTypePiece(i_source);
         piecesListHash[i_source].transform.position = new Vector3(transPointsXY[0], transPointY, transPointsXY[1]);
         changeKeyValueOfPieceDictionary(i_source, i_destintion);
-        Debug.Log("change: " + "X: " + transPointsXY[0] + " Z: " + transPointsXY[1] + " source: " + i_source + " destination : " + i_destintion);
+        Debug.Log("change: " + "X: " + transPointsXY[0] + " Z: " + transPointsXY[1] + " source: " + i_source + " destination : " + i_destintion +
+            " ListHash size: " + piecesListHash.Count + " configBoard size: " + logicBoard.getBuilderConfig().boardConfig.Count);
     }
     // conver point from logic board to points X Y 
     private int[] getConvertPoints(byte i_index) { return BoardCombin.getPointVirtual(i_index); }

@@ -148,6 +148,6 @@ public class Pawn : Piece
 
     public Piece getPromotinPiece()
     {
-        return new Pawn(this.m_piecePosition, this.m_pieceColor, this.m_pieceType , false);
+        return new Queen(this.m_piecePosition, this.m_pieceColor, this.m_pieceType , false);
     }
 }

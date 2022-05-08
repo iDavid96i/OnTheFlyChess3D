@@ -1,13 +1,11 @@
-using System.Collections;
 using System.Collections.Generic;
-using UnityEngine;
 
-public class StandardBoardEvaluator : BoardEvaluator
+public class StandardBoardEvaluator 
 {
-    public static int CHECK_BONUS = 50;
+    public static int CHECK_BONUS = 45;
     public static int CHECK_MATE_BONUS = 10000;
     public static int DEPTH_BONUS = 100;
-    public static int CASTLE_BONUS = 60;
+    public static int CASTLE_BONUS = 25;
     public static int ATTACK_MULTIPLIER = 2;
     public int evaluate(Board i_board, int i_depth)
     {
@@ -17,9 +15,8 @@ public class StandardBoardEvaluator : BoardEvaluator
     }
     private int scorePlayer(Board i_board, Player i_player, int i_depth)
     {
-        return pieceValue(i_player) + mobility(i_player) + check(i_player) + checkMake(i_player, i_depth) + castled(i_player) + attacks(i_player);
+        return KingSafety(i_player) + pieceValue(i_player) + mobility(i_player) + check(i_player) + checkMake(i_player, i_depth) + castled(i_player) + attacks(i_player);
     }
-
     private static int attacks(Player i_player)
     {
         int attackScore = 0;
@@ -78,5 +75,15 @@ public class StandardBoardEvaluator : BoardEvaluator
         }
 
         return pieceValueScore;
+    }
+    private static int KingSafety(Player i_plyer)
+    {
+        KingSaftyAnalyzer analyzer = new KingSaftyAnalyzer();
+        
+        KingDistance kingDis = analyzer.calculateKingTropism(i_plyer);
+
+        return ((kingDis.getEnemyPiece().getPieceValue() / 100) * kingDis.getDistance());
+
+
     }
 }

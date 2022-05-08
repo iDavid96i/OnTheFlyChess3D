@@ -7,9 +7,9 @@ using UnityEngine;
 // TODO: for smart AI need to add for each piece his value on a current Tile
 
 
-public class MiniMax : MoveStrategy
+public class MiniMax 
 {
-    private BoardEvaluator boardEvaluator;
+    private StandardBoardEvaluator boardEvaluator;
     private int searchDepth;
   
     public MiniMax(int i_searchDepth)
@@ -32,7 +32,7 @@ public class MiniMax : MoveStrategy
         for (int i = 0; i < numMoves; i++)
         {
             List<Move> m = i_board.currentPlayer().getLegalMoves()[i];
-           
+
 
             foreach (Move move in m)
             {
@@ -41,7 +41,6 @@ public class MiniMax : MoveStrategy
                 {
                     currentValue = i_board.currentPlayer().getPlayerColor() == PieceColor.WHITE ? min(moveTran.getTransitionBoard(), searchDepth - 1, highestSeenvalue, lowestSeenValue) :
                                                                                                   max(moveTran.getTransitionBoard(), searchDepth - 1, highestSeenvalue, lowestSeenValue);
-
                     if(i_board.currentPlayer().getPlayerColor() == PieceColor.WHITE && currentValue > highestSeenvalue)
                     {
                         highestSeenvalue = currentValue;
@@ -59,6 +58,14 @@ public class MiniMax : MoveStrategy
         }
         return bestMove;
     }
+    private int calculateAttackBonus(Player i_player, Move i_move)
+    {
+        int attackBonus = i_move.isAttack() ? 1000 : 0;
+
+        return attackBonus * (i_player.getPlayerColor() == PieceColor.WHITE ? 1 : -1);
+    }
+
+
     public int min(Board i_board, int i_depth, int i_highest, int i_lowest)
     {
         if(i_depth == 0 || isEndGameSenario(i_board))

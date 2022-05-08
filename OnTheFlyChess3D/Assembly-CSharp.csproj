@@ -60,6 +60,7 @@
     <Compile Include="Assets\Scripts\UnityGUI\GameEngine.cs" />
     <Compile Include="Assets\Scripts\board\Move.cs" />
     <Compile Include="Assets\Scripts\board\Board.cs" />
+    <Compile Include="Assets\Scripts\UnityGUI\BoardCombin.cs" />
     <Compile Include="Assets\Scripts\UnityGUI\User.cs" />
     <Compile Include="Assets\Scripts\Pieces\King.cs" />
     <Compile Include="Assets\Scripts\board\Tile.cs" />
@@ -77,15 +78,14 @@
     <Compile Include="Assets\Scripts\Enums\MoveStatus.cs" />
     <Compile Include="Assets\Scripts\UnityGUI\EndGameState.cs" />
     <Compile Include="Assets\Scripts\AI\OpeningMove.cs" />
-    <Compile Include="Assets\Scripts\AI\MoveStrategy.cs" />
-    <Compile Include="Assets\Scripts\AI\BoardEvaluator.cs" />
     <Compile Include="Assets\Scripts\Player\Player.cs" />
     <Compile Include="Assets\Scripts\UnityGUI\GUIMoveEvent.cs" />
     <Compile Include="Assets\Scripts\Pieces\Piece.cs" />
     <Compile Include="Assets\Scripts\Pieces\Bishop.cs" />
+    <Compile Include="Assets\Scripts\AI\KingSaftyAnalyzer.cs" />
     <Compile Include="Assets\Scripts\board\BoardUtils.cs" />
     <Compile Include="Assets\Scripts\AI\MiniMax.cs" />
-    <Compile Include="Assets\Scripts\UnityGUI\BoardCombin.cs" />
+    <Compile Include="Assets\Scripts\AI\GameDataBase.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
