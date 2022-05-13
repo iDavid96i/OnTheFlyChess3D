@@ -37,36 +37,117 @@ public class GameEngine : MonoBehaviour
     // object of end game 
     private EndGameState endGameObjState = new EndGameState();
 
+    // data base stream
+    private GameDataBase gameDataBase = new GameDataBase();
+    private List<string> savedGame;
+    private int indexReadGame = 0;
 
     void Start()
     {
         initPieceList();
         initializePlayerTurn();
         initGameObjTiles();
- 
-        //MyTimer.startTimer();
 
-        // *** test ***
 
-        //myDestroyGameObj(63);
-
-        //InitializePlayerTurn();
-        //startOpeningForBot();
-
-        /*transGamePiece(1, 20);
-          transGamePiece(2, 21);
-          transGamePiece(4, 22);
-          transGamePiece(5, 23);
-          transGamePiece(6, 24);
-          transGamePiece(7, 26);
-          transGamePiece(8, 30);*/
+        // init write stream
+        //gameDataBase.initStreamWriter()
+        gameDataBase.initStreamRead();
+        savedGame = gameDataBase.Read();
     }
     void Update()
     {
-        turnEngine();
+        liveGameTurnEngine();
+
+        //createSaveingGame();
+        //playKnowingGame();
+    }
+
+    // read a saved game to play
+    private void playKnowingGame()
+    {
+        if(indexReadGame < savedGame.Count)
+        {
+            
+
+            string strLine = savedGame[indexReadGame];
+
+            int diff = strLine.Length - 1;
+
+            string stePoint = ",";
+            Debug.LogError("Lengthhhhhhhhhhhhhhhhhhh "+strLine.Length);
+            int indexPoint = strLine.IndexOf(stePoint);
+
+            string strSource = strLine.Substring(0, indexPoint);
+            Debug.Log("str: " + strLine + " point: " + indexPoint + " s: " + strSource + " d: ");
+
+            string strDest = strLine.Substring(indexPoint + 1, diff - 1);
+
+          
+
+            int source = int.Parse(strSource);
+
+            int dest = int.Parse(strDest);
+
+            if (piecesListHash.ContainsKey((short)dest))
+            {
+                myDestroyGameObj((byte)dest);
+            }
+
+
+            transGamePiece((byte)source, (byte)dest);
+
+
+        }
+        else
+        {
+            Debug.LogError("game end! ");
+            Debug.Break();
+        }
+    }
+
+    // create new game by write to file
+    private void createSaveingGame()
+    {
+        Move aiMove;
+        MoveTransition transition;
+        byte source;
+        byte destination;
+        
+        if (botStepMove < 5)
+        {
+            aiMove = botMovesObj.firstKnowingOpening(logicBoard, botStepMove);
+            botStepMove++;
+        }
+        else
+        {
+            aiMove = strategy.execute(logicBoard);
+
+        }
+        transition = logicBoard.currentPlayer().makeMove(aiMove);
+
+        if (transition.getMoveStatus())
+        {
+            source = (byte)aiMove.getCurrentCoord();
+            destination = (byte)aiMove.getDestinationCoor();
+
+            logicBoard = transition.getTransitionBoard();
+
+            string writeStr = string.Format("{0},{1}", source, destination);
+            gameDataBase.Write(writeStr);
+
+
+            if (logicBoard.m_currentPlayer.isInCheckMake())
+            {
+                gameDataBase.closeWrite();
+                Debug.LogError("finish create game");
+                Debug.Break();
+                
+            }
+        }
+
     }
     // game Processing
-    private void turnEngine()
+    private void liveGameTurnEngine()
     {
         if(turnQueue.Peek() == PiecesTpye.White)
         {

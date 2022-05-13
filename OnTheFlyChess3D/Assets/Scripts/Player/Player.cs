@@ -24,7 +24,6 @@ public abstract class Player
     
     public  List<List<Move>> combine(List<List<Move>> i_legalMoves, List<List<Move>> i_opponentMoves)
     {
-     
         List<Move> tempLegalMove = new List<Move>();
         List<Move> tempOpponentMove = new List<Move>();
         
